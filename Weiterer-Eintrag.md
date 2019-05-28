@@ -6,3 +6,11 @@ Neuer Eintrag
 
 ![Alternative Text](Bilder/TestBild2.png "Hinweis zum Bild")
 
+Eintrag per Referenz:
+
+![Alternativer Text][Mein Bild]
+
+![Alternativer Text][Mein Bild]
+
+
+[Mein Bild]: Bilder/TestBild2.png "Hinweis zum Bild per Referenz"

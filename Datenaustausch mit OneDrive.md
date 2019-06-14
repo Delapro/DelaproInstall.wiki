@@ -19,3 +19,13 @@
 
 Für die OneDrive Lösung wird Windows 10 mit dem Mai 2019 Update (1903) benötigt.
 
+
+Beschreibung der OneDrive-Symbole: https://support.office.com/de-de/article/was-bedeuten-die-onedrive-symbole-11143026-8000-44f8-aaa9-67c985aa49b3
+
+Beschreibung von Begrenzungen für Größe und Dateinamen: https://support.office.com/de-de/article/ung%C3%BCltige-datei-und-dateitypen-in-onedrive-onedrive-for-business-und-sharepoint-64883a5d-228e-48f5-b3d2-eb39e07630fa
+
+
+weitere Links zu OneDrive:
+[Onedrive Synchronisierung anhalten](https://support.office.com/de-de/article/anhalten-und-fortsetzen-der-synchronisierung-in-onedrive-2152bfa4-a2a5-4d3a-ace8-92912fb4421e)
+
+[OneDrive Hilfecenter](https://support.office.com/de-de/onedrive)

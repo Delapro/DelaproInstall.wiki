@@ -29,3 +29,7 @@ weitere Links zu OneDrive:
 [Onedrive Synchronisierung anhalten](https://support.office.com/de-de/article/anhalten-und-fortsetzen-der-synchronisierung-in-onedrive-2152bfa4-a2a5-4d3a-ace8-92912fb4421e)
 
 [OneDrive Hilfecenter](https://support.office.com/de-de/onedrive)
+
+## OneDrive- bzw. Microsoft-Konto erstellen
+
+Um OneDrive nutzen zu können benötigt man ein Microsoft-Konto. Falls man noch keines hat kann man dies unter https://account.microsoft.com erstellen. Dazu klickt man auf der Seite auf den Eintrag "Erstellen Sie ein Microsoft-Konto". Es erscheint ein kleines Fenster, wo man ein Konto erstellen kann. Hier gibt es zwei Möglichkeiten fortzufahren. Wenn man bereits eine E-Mail-Adresse besitzt, dann kann man diese als Identifikation für das Microsoft-Konto verwenden, indem man diese direkt eingibt und die nachfolgenden Schritte bearbeitet. Falls man noch keine E-Mail-Adresse hat, dann kann man über den Link "Neue E-Mail-Adresse anfordern" eine E-Mail-Adresse anlegen, dabei wird gleichzeitig auch ein Microsoft-Konto angelegt.

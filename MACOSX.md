@@ -1,0 +1,48 @@
+Delapro kann auf einem Mac installiert werden, allerdings wird dazu eine virtuelle Maschine benötigt.
+
+Hier wird die Einrichtung am Beispiel von VirtualBox beschrieben.
+
+# VirtualBox herunterladen
+
+https://virtualbox.org
+
+# Oracle Treiber zulassen
+
+Im Terminal 
+
+'''cmd
+sudo spctl --master-disable
+'''
+
+ausführen und Systemeinstellungen->Sicherheit öffnen. Im Register Allgemein sollten bei "Apps-Download erlauben von" sollte ein dritter Punkt Überall/Anywhere auftauchen. Ansonsten Mac neu starten, bzw. Systemeinstellungen einmal zwangsbeenden.
+
+[Weitere Beschreibung zum Problem](https://medium.com/@DMeechan/fixing-the-installation-failed-virtualbox-error-on-mac-high-sierra-7c421362b5b5)
+
+# VirtualBox installieren
+
+Wenn diese Überall-Einstellung aktiv ist, dann kann man mit der Installation von Virtualbox beginnen.
+
+Bei weiteren Problemen mit der Installation hier schauen: https://forums.virtualbox.org/viewforum.php?f=8
+
+# Die Änderung für die Oracle-Treiberinstallation wieder rückgängig machen
+
+Im Terminal 
+
+'''cmd
+sudo spctl --master-enable
+'''
+
+ausführen und Systemeinstellungen->Sicherheit öffnen. Im Register Allgemein sollten bei "Apps-Download erlauben von" nur noch zwei Punkte auftauchen.
+
+# Windows 10 ISO herunterladen
+
+[Windows 10 ISO herunterladen](https://www.microsoft.com/de-de/software-download/windows10ISO)
+
+# Virtuelle Maschine in VirtualBox anlegen
+
+In VirtualBox legt man ganz normal eine virtuelle Maschine an. Man sollte mind. 3072MB Speicher und mind. 2 Prozessoren zuordnen. Die Festplatte sollte bei normalen Gegebenheiten 100GB groß sein. Es muss dann obige Windows 10 ISO noch zugeordnet werden. Netzwerk sollte von NAT auf Bridged gestellt werden, damit die IP-Adressen vom lokalen Router kommen und Kommunikation mit lokalen Druckern usw. möglich wird.
+
+# Starten der VM und Einrichtung von Windows 10
+
+Die VM startet man und richtet dann Windows 10 Pro ein. Als Benutzer sollter ein lokaler Benutzer angelegt werden. Ist die VM komplett eingerichtet, spielt man die Windows 10 Updates ein. Sinnvoll ist evtl. noch den Namen des Windows 10 Rechner in einen sinnvollen Namen umzuändern.
+

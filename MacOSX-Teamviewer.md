@@ -17,4 +17,5 @@ Falls man Dateien direkt auf den Mac laden möchte muss man auch noch den Dateiz
 
 ## Teamviewer Host
 
-TV Host benötigt noch den Festplattenvollzugriff. Diesen kann man manuell erreichen, indem man auf + klickt, und bei Anwendungen den Teamviewer Host auswählt.
+TV Host benötigt noch den Festplattenvollzugriff. Diesen kann man manuell erreichen, indem man auf + klickt, und bei Anwendungen den Teamviewer Host auswählt. Außerdem muss bei den Bedienhilfen TeamViewer_Desktop noch hinzugefügt bzw. erlaubt werden.
+

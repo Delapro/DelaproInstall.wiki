@@ -33,3 +33,7 @@ weitere Links zu OneDrive:
 ## OneDrive- bzw. Microsoft-Konto erstellen
 
 Um OneDrive nutzen zu können benötigt man ein Microsoft-Konto. Falls man noch keines hat kann man dies unter https://account.microsoft.com erstellen. Dazu klickt man auf der Seite auf den Eintrag "Erstellen Sie ein Microsoft-Konto". Es erscheint ein kleines Fenster, wo man ein Konto erstellen kann. Hier gibt es zwei Möglichkeiten fortzufahren. Wenn man bereits eine E-Mail-Adresse besitzt, dann kann man diese als Identifikation für das Microsoft-Konto verwenden, indem man diese direkt eingibt und die nachfolgenden Schritte bearbeitet. Falls man noch keine E-Mail-Adresse hat, dann kann man über den Link "Neue E-Mail-Adresse anfordern" eine E-Mail-Adresse anlegen, dabei wird gleichzeitig auch ein Microsoft-Konto angelegt.
+
+## zur Einbindung beim Gegenüber
+
+https://support.microsoft.com/de-de/office/hinzuf%C3%BCgen-und-synchronisieren-von-geteilten-ordnern-auf-onedrive-8a63cd47-1526-4cd8-bd09-ee3f9bfc1504

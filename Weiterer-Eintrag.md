@@ -14,3 +14,7 @@ Eintrag per Referenz:
 
 
 [Mein Bild]: Bilder/TestBild2.png "Hinweis zum Bild per Referenz"
+
+Unicode Character verwenden: &#9658; (Pfeil nach rechts), wird geschrieben als `&#9658;`
+
+Daneben kann man auch spezielle Zeichen verwenden, wie z. B. :+1:, welches mittels `:+1:` geschrieben wird.

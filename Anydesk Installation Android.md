@@ -59,12 +59,15 @@ Tippen Sie auf "AnyDesk Control Service (AD1)" und es öffnen sich die Einstellu
 ![Bedienungshilfen AnyDesk Control Service Einstellungen](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen.png "Bedienungshilfen AnyDesk Control Service Einstellungen")
 
 Es öffnet sich ein weiteres Hinweisfenster in dem Sie auf **Zulassen** tippen:
+
 ![Bedienungshilfen AnyDesk Control Service Kontrolle zulassen Hinweis](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Kontrolle-zulassen.png "Bedienungshilfen AnyDesk Control Servcice Kontrolle zulassen")
 
 Der AnyDesk Control Service wird nun als aktiv angezeigt:
+
 ![Bedienungshilfen AnyDesk Control Service Einstellungen aktiv](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen-Aktiv.png "Bedienungshilfen AnyDesk Control Service Einstellungen aktiv")
 
 Gehen Sie nun mit dem Pfeil oben links zurück und Sie sehen den AnyDesk Control Service als an:
+
 ![Bedienungshilfen AnyDesk Control Service An](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-An.png "Bedienungshilfen AnyDesk Control Service an")
 
 Verlassen Sie nun die Bedienungshilfen, es öffnet sich automatisch wieder Anydesk. Nun erscheint noch ein Hinweis auf **Akku-Optimierungen**, tippen Sie einfach auf OK:
@@ -75,12 +78,7 @@ Verlassen Sie nun die Bedienungshilfen, es öffnet sich automatisch wieder Anyde
 
 Wurde alles eingerichtet, so erscheint nun beim ersten Start von AnyDesk ein Tutorial, welches Ihnen die Bedienung von AnyDesk unter Android nahe bringt. Bei den verschiedenen Tutorialhinweisen tippen Sie einfach immer auf den Bildschirm damit es weiter geht.
 
-![AnyDesk Tutorial Menü](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Menü.png "AnyDesk Tutorial Menü")
-
-![AnyDesk Tutorial Verbindungsstatus](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbindungsstatus.png "AnyDesk Tutorial Verbindungsstatus")
-
-![AnyDesk Tutorial Ihre Adresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-IhreAdresse.png "AnyDesk Tutorial Ihre Adresse")
-
+![AnyDesk Tutorial Menü](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Menü.png "AnyDesk Tutorial Menü") ![AnyDesk Tutorial Verbindungsstatus](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbindungsstatus.png "AnyDesk Tutorial Verbindungsstatus") ![AnyDesk Tutorial Ihre Adresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-IhreAdresse.png "AnyDesk Tutorial Ihre Adresse")
 ![AnyDesk Tutorial Zieladresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Zieladresse.png "AnyDesk Tutorial Zieladresse")
 
 ![AnyDesk Tutorial Verbinden](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbinden.png "AnyDesk Tutorial Verbinden")

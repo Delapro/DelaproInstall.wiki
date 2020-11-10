@@ -91,5 +91,8 @@ AnyDesk-Tutorial-Schnellwahl
 
 im Han
 
-AnyDesk-Grundmaske
+![Bedienungshilfen AnyDesk Control Service An](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Grundmaske.png "Bedienungshilfen AnyDesk Control Service an")
+
+
+
 

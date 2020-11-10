@@ -78,11 +78,7 @@ Verlassen Sie nun die Bedienungshilfen, es öffnet sich automatisch wieder Anyde
 
 Wurde alles eingerichtet, so erscheint nun beim ersten Start von AnyDesk ein Tutorial, welches Ihnen die Bedienung von AnyDesk unter Android nahe bringt. Bei den verschiedenen Tutorialhinweisen tippen Sie einfach immer auf den Bildschirm damit es weiter geht.
 
-![AnyDesk Tutorial Menü](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Menü.png "AnyDesk Tutorial Menü") ![AnyDesk Tutorial Verbindungsstatus](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbindungsstatus.png "AnyDesk Tutorial Verbindungsstatus") ![AnyDesk Tutorial Ihre Adresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-IhreAdresse.png "AnyDesk Tutorial Ihre Adresse")
-![AnyDesk Tutorial Zieladresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Zieladresse.png "AnyDesk Tutorial Zieladresse")
-
-![AnyDesk Tutorial Verbinden](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbinden.png "AnyDesk Tutorial Verbinden")
-
+![AnyDesk Tutorial Menü](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Menue.png "AnyDesk Tutorial Menü") ![AnyDesk Tutorial Verbindungsstatus](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbindungsstatus.png "AnyDesk Tutorial Verbindungsstatus") ![AnyDesk Tutorial Ihre Adresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-IhreAdresse.png "AnyDesk Tutorial Ihre Adresse") ![AnyDesk Tutorial Zieladresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Zieladresse.png "AnyDesk Tutorial Zieladresse") ![AnyDesk Tutorial Verbinden](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbinden.png "AnyDesk Tutorial Verbinden") 
 ![AnyDesk Tutorial Schnellwahl](Bilder/AnyDesk/Android/AnyDesk-Tutorial-Schnellwahl.png "AnyDesk Tutorial Schnellwahl")
 
 ### AnyDesk Grundmaske

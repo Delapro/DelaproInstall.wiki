@@ -90,25 +90,35 @@ Wurde alles korrekt eingerichtet und das Tutorial bereits durchlaufen, meldet si
 Für Fernwartungen geben Sie uns bitte immer **Ihre Adresse** durch, damit wir uns mit Ihrem Gerät verbinden können.
 
 
-Aufnehmen oder Streamen mit der App "AnyDesk" starten?
-
-Die App "AnyDesk" erhält Zugriff auf alle Informationen, die auf deinem Bildschirm sichtbar sind oder von deinem Gerät wiedergegeben werden, während du aufnimmst oder streamst. Dazu gehören beispielsweise Passwörter, Zahlungsdetails, Fotos, Nachrichten und Audioinhalte.
-
-<Abbrechen> <Jetzt starten>
-
 ### AnyDesk eingehende Verbindung zulassen
 
-AnyDesk-Verbindung-Sicherheitshinweis1
+Ist AnyDesk auf Ihrem Android-Gerät gestartet und es erfolgt eine Verbindungsanfrage, erscheint diese Meldung:
 
-AnyDesk-Verbindung-Sicherheitshinweis2
+![AnyDesk Verbindung eingehend](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Verbindung-Eingehend.png "AnyDesk Verbindung eingehend")
 
-AnyDesk-Verbindung-Sicherheitshinweis1-akzeptiert
+Tippen Sie bitte auf **Annehmen**. Anschließend erscheint diese Meldung, welche Sie bitte mit **Jetzt starten** bestätigen
 
-AnyDesk-Verbindung-Eingehend
+  Aufnehmen oder Streamen mit der App "AnyDesk" starten?
 
-AnyDesk-Verbindung-Aktiv
+  Die App "AnyDesk" erhält Zugriff auf alle Informationen, die auf deinem Bildschirm sichtbar sind oder von deinem Gerät wiedergegeben werden, während du aufnimmst oder streamst. Dazu gehören beispielsweise Passwörter, Zahlungsdetails, Fotos, Nachrichten und Audioinhalte.
+
+  "Abbrechen" "Jetzt starten"
+
+Nun erscheint noch ein Verbindungs-Sicherheitshinweis, welcher einmalig bestätigt werden muss:
+
+![AnyDesk Verbindung Sicherheitshinweis1](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Verbindung-Sicherheitshinweis1.png "AnyDesk Verbindung Sicherheitshinweis1") 
+![AnyDesk Verbindung Sicherheitshinweis2](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Verbindung-Sicherheitshinweis2.png "AnyDesk Verbindung Sicherheitshinweis2")
+
+Setzen Sie hier bitte das Häkchen bei **Ich bin mir der Risiken bewusst** und tippen dann auf **Akzeptieren**:
+
+![AnyDesk Verbindung Sicherheitshinweis1 aktzeptiert](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Verbindung-Sicherheitshinweis1-akzeptiert.png "AnyDesk Verbindung Sicherheitshinweis1 akzeptiert")
+
+Wurde die Verbindung erfolgreich aufgebaut erscheint nun dieses Fenster:
+
+![AnyDesk Verbindung Aktiv](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Verbindung-Aktiv.png "AnyDesk Verbindung aktiv")
 
 ### AnyDesk Sitzung beenden
 
 Zum Beenden von AnyDesk auf Ihrem Gerät gibt es verschiedene Möglichkeiten. Die einfachste ist, einfach AnyDesk mittels AnyDesk-Symbol vom Startbildschirm nochmal aufzurufen. Hier findet man dann die aktuelle Sitzung und kann diese beenden.
 
+![AnyDesk Verbindung Aktiv](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Verbindung-Aktiv.png "AnyDesk Verbindung aktiv")

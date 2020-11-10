@@ -18,7 +18,7 @@ Installieren Sie die App:
 
 Öffnen der App:
 
-![Google Playstore Anydesk Öffnen](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Öffnen.png "Öffnen von Anydesk im Google Playstore")
+![Google Playstore Anydesk Öffnen](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Oeffnen.png "Öffnen von Anydesk im Google Playstore")
 
 ## Erster Start von AnyDesk
 

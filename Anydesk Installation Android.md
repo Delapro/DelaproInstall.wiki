@@ -50,15 +50,15 @@ Nach der Installation des Plugins und dem erneuten Start von AnyDesk erscheint n
 
 ![Erster Start Anydesk Plugin Aktivierung Hinweis](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Hinweis-Plugin-Aktivierung.png "Hinweis zu AnyDesk Plugin Aktivierung für Fernsteuerung")
 
-Tippen Sie auf OK und es erscheint das Fenster mit den Bedienungshilfen, dort finden Sie bei "Heruntergeladene Apps" "AnyDesk Control Service AD1":
+Tippen Sie auf **OK** und es erscheint das Fenster mit den Bedienungshilfen, dort finden Sie bei "Heruntergeladene Apps" **AnyDesk Control Service AD1**:
 
 ![Bedienungshilfen AnyDesk Control Service Aus](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Aus.png "Bedienungshilfen AnyDesk Control Service aus")
 
-Tippen Sie auf "AnyDesk Control Service (AD1)" und es öffnen sich die Einstellungen zum Dienst:
+Tippen Sie auf **AnyDesk Control Service AD1** und es öffnen sich die Einstellungen zum Dienst:
 
 ![Bedienungshilfen AnyDesk Control Service Einstellungen](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen.png "Bedienungshilfen AnyDesk Control Service Einstellungen")
 
-Es öffnet sich ein weiteres Hinweisfenster in dem Sie auf **Zulassen** tippen:
+Aktivieren Sie nun den Schalter bei **AnyDesk Control Service AD1 verwenden**. Es öffnet sich ein weiteres Hinweisfenster in dem Sie auf **Zulassen** tippen:
 
 ![Bedienungshilfen AnyDesk Control Service Kontrolle zulassen Hinweis](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Kontrolle-zulassen.png "Bedienungshilfen AnyDesk Control Servcice Kontrolle zulassen")
 
@@ -70,7 +70,7 @@ Gehen Sie nun mit dem Pfeil oben links zurück und Sie sehen den AnyDesk Control
 
 ![Bedienungshilfen AnyDesk Control Service An](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-An.png "Bedienungshilfen AnyDesk Control Service an")
 
-Verlassen Sie nun die Bedienungshilfen, es öffnet sich automatisch wieder Anydesk. Nun erscheint noch ein Hinweis auf **Akku-Optimierungen**, tippen Sie einfach auf OK:
+Verlassen Sie nun die Bedienungshilfen, es öffnet sich automatisch wieder Anydesk. Nun erscheint noch ein Hinweis auf **Akku-Optimierungen**, tippen Sie einfach auf **OK**:
 
 ![AnyDesk Akku Optimierung Hinweis](Bilder/AnyDesk/Android/25Prozent/AnyDesk-AkkuOptimierungen-Hinweis.png "AnyDesk Akku Optimierung Hinweis")
 
@@ -87,7 +87,7 @@ Wurde alles korrekt eingerichtet und das Tutorial bereits durchlaufen, meldet si
 
 ![AnyDesk Grundmaske](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Grundmaske.png "AnyDesk Grundmaske")
 
-Für Fernwartungen geben Sie uns bitte immer Ihre Adresse durch, damit wir uns mit Ihrem Gerät verbinden können.
+Für Fernwartungen geben Sie uns bitte immer **Ihre Adresse** durch, damit wir uns mit Ihrem Gerät verbinden können.
 
 
 Aufnehmen oder Streamen mit der App "AnyDesk" starten?

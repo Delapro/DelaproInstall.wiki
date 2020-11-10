@@ -58,10 +58,10 @@ Tippen Sie auf "AnyDesk Control Service (AD1)" und es öffnen sich die Einstellu
 
 ![Bedienungshilfen AnyDesk Control Service Einstellungen](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen.png "Bedienungshilfen AnyDesk Control Service Einstellungen")
 
-Es öffnet sich ein weiteres Hinweisfenster in dem Sie auf **Zulassen** tippen
+Es öffnet sich ein weiteres Hinweisfenster in dem Sie auf **Zulassen** tippen:
 ![Bedienungshilfen AnyDesk Control Service Kontrolle zulassen Hinweis](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Kontrolle-zulassen.png "Bedienungshilfen AnyDesk Control Servcice Kontrolle zulassen")
 
-Der AnyDesk Control Service wird nun als aktiv angezeigt
+Der AnyDesk Control Service wird nun als aktiv angezeigt:
 ![Bedienungshilfen AnyDesk Control Service Einstellungen aktiv](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen-Aktiv.png "Bedienungshilfen AnyDesk Control Service Einstellungen aktiv")
 
 Gehen Sie nun mit dem Pfeil oben links zurück und Sie sehen den AnyDesk Control Service als an:

@@ -6,19 +6,19 @@ Hier wird Schritt für Schritt erklärt, wie Anydesk auf Android 11 installiert 
 
 Rufen Sie wie gewohnt den Google Playstore auf und geben bei der Suche 'Anydesk' ein:
 
-![Google Playstore Anydesk Suche](Bilder/AnyDesk/Android/PlayStore-AnyDesk-Suche.png "Suche von Anydesk im Google Playstore")
+![Google Playstore Anydesk Suche](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Suche.png "Suche von Anydesk im Google Playstore")
 
 Wählen Sie den Eintrag "Anydesk Computer-Fernsteuerung" aus:
 
-![Google Playstore Anydesk Info](Bilder/AnyDesk/Android/PlayStore-AnyDesk-Info.png "Info zu Anydesk im Google Playstore")
+![Google Playstore Anydesk Info](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Info.png "Info zu Anydesk im Google Playstore")
 
 Installieren Sie die App:
 
-![Google Playstore Anydesk Installation](Bilder/AnyDesk/Android/PlayStore-AnyDesk-Installation.png "Installation von Anydesk im Google Playstore")
+![Google Playstore Anydesk Installation](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Installation.png "Installation von Anydesk im Google Playstore")
 
 Öffnen der App:
 
-![Google Playstore Anydesk Öffnen](Bilder/AnyDesk/Android/PlayStore-AnyDesk-Öffnen.png "Öffnen von Anydesk im Google Playstore")
+![Google Playstore Anydesk Öffnen](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Öffnen.png "Öffnen von Anydesk im Google Playstore")
 
 ## Erster Start von AnyDesk
 
@@ -26,73 +26,95 @@ Installieren Sie die App:
 
 Beim ersten Start von AnyDesk erscheint ein Hinweis auf ein fehlendes Plugin:
 
-![Erster Start Anydesk Plugin Hinweis](Bilder/AnyDesk/Android/AnyDesk-Hinweis-Plugin.png "Hinweis zu AnyDesk Plugin für Fernsteuerung")
+![Erster Start Anydesk Plugin Hinweis](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Hinweis-Plugin.png "Hinweis zu AnyDesk Plugin für Fernsteuerung")
 
 Tippen Sie auf OK und es erscheint wieder der Playstore mit dem "AnyDesk control plugin (ad1)":
 
-![Google Playstore Anydesk Plugin Info](Bilder/AnyDesk/Android/PlayStore-AnyDesk-Plugin-Info.png "Info zu Anydesk Plugin im Google Playstore")
+![Google Playstore Anydesk Plugin Info](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Plugin-Info.png "Info zu Anydesk Plugin im Google Playstore")
 
 Installieren Sie dieses:
 
-![Google Playstore Anydesk Plugin Installation](Bilder/AnyDesk/Android/PlayStore-AnyDesk-Plugin-Installation.png "Installation von AnyDesk control plugin (ad1) im Google Playstore")
+![Google Playstore Anydesk Plugin Installation](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Plugin-Installation.png "Installation von AnyDesk control plugin (ad1) im Google Playstore")
 
 Nach der Installation lässt sich das Plugin aber nicht öffnen, sondern stellt sich so dar:
 
-![Google Playstore Anydesk Plugin nach Installation](Bilder/AnyDesk/Android/PlayStore-AnyDesk-Plugin-NachInstallation.png "Nach Installation von AnyDesk control plugin (ad1) im Google Playstore")
+![Google Playstore Anydesk Plugin nach Installation](Bilder/AnyDesk/Android/25Prozent/PlayStore-AnyDesk-Plugin-NachInstallation.png "Nach Installation von AnyDesk control plugin (ad1) im Google Playstore")
 
 Gehen Sie nach der Installation des Plugins wieder auf Ihren Android Startbildschirm und suchen das Symbol von AnyDesk und tippen dieses zum Starten an:
 
-![Anydesk Symbol](Bilder/AnyDesk/Android/AnyDesk-Symbol.png "AnyDesk Symbol")
+![Anydesk Symbol](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Symbol.png "AnyDesk Symbol")
 
 ### Plugin Aktivierung
 
 Nach der Installation des Plugins und dem erneuten Start von AnyDesk erscheint nun ein Hinweis auf die Aktivierung des Plugins:
 
-![Erster Start Anydesk Plugin Aktivierung Hinweis](Bilder/AnyDesk/Android/AnyDesk-Hinweis-Plugin-Aktivierung.png "Hinweis zu AnyDesk Plugin Aktivierung für Fernsteuerung")
+![Erster Start Anydesk Plugin Aktivierung Hinweis](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Hinweis-Plugin-Aktivierung.png "Hinweis zu AnyDesk Plugin Aktivierung für Fernsteuerung")
 
 Tippen Sie auf OK und es erscheint das Fenster mit den Bedienungshilfen, dort finden Sie bei "Heruntergeladene Apps" "AnyDesk Control Service AD1":
 
-![Bedienungshilfen AnyDesk Control Service Aus](Bilder/AnyDesk/Android/Bedienungshilfen-AnyDesk-Control-Service-Aus.png "Bedienungshilfen AnyDesk Control Service aus")
+![Bedienungshilfen AnyDesk Control Service Aus](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Aus.png "Bedienungshilfen AnyDesk Control Service aus")
 
 Tippen Sie auf "AnyDesk Control Service (AD1)" und es öffnen sich die Einstellungen zum Dienst:
 
-![Bedienungshilfen AnyDesk Control Service Einstellungen](Bilder/AnyDesk/Android/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen.png "Bedienungshilfen AnyDesk Control Service Einstellungen")
+![Bedienungshilfen AnyDesk Control Service Einstellungen](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen.png "Bedienungshilfen AnyDesk Control Service Einstellungen")
 
 Es öffnet sich ein weiteres Hinweisfenster in dem Sie auf **Zulassen** tippen
-![Bedienungshilfen AnyDesk Control Service Kontrolle zulassen Hinweis](Bilder/AnyDesk/Android/Bedienungshilfen-AnyDesk-Control-Service-Kontrolle-zulassen.png "Bedienungshilfen AnyDesk Control Servcice Kontrolle zulassen")
+![Bedienungshilfen AnyDesk Control Service Kontrolle zulassen Hinweis](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Kontrolle-zulassen.png "Bedienungshilfen AnyDesk Control Servcice Kontrolle zulassen")
 
 Der AnyDesk Control Service wird nun als aktiv angezeigt
-![Bedienungshilfen AnyDesk Control Service Einstellungen aktiv](Bilder/AnyDesk/Android/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen-Aktiv.png "Bedienungshilfen AnyDesk Control Service Einstellungen aktiv")
+![Bedienungshilfen AnyDesk Control Service Einstellungen aktiv](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-Einstellungen-Aktiv.png "Bedienungshilfen AnyDesk Control Service Einstellungen aktiv")
 
 Gehen Sie nun mit dem Pfeil oben links zurück und Sie sehen den AnyDesk Control Service als an:
-![Bedienungshilfen AnyDesk Control Service An](Bilder/AnyDesk/Android/Bedienungshilfen-AnyDesk-Control-Service-An.png "Bedienungshilfen AnyDesk Control Service an")
+![Bedienungshilfen AnyDesk Control Service An](Bilder/AnyDesk/Android/25Prozent/Bedienungshilfen-AnyDesk-Control-Service-An.png "Bedienungshilfen AnyDesk Control Service an")
 
-Verlassen Sie nun die Bedienungshilfen, es öffnet sich automatisch wieder Anydesk.
+Verlassen Sie nun die Bedienungshilfen, es öffnet sich automatisch wieder Anydesk. Nun erscheint noch ein Hinweis auf **Akku-Optimierungen**, tippen Sie einfach auf OK:
 
-> Falls ein Hinweis auf **Akku-Optimierungen** erscheinen sollte, treffen Sie Ihre Auswahl. Die Akku-Optimierungen sind nur für spätere unbeaufsichtigte Zugriff zu einem späteren Zeitpunkt von Bedeutung. Tippen Sie einfach auf OK.
+![AnyDesk Akku Optimierung Hinweis](Bilder/AnyDesk/Android/25Prozent/AnyDesk-AkkuOptimierungen-Hinweis.png "AnyDesk Akku Optimierung Hinweis")
 
 ### AnyDesk Tutorial
 
-Wurde alles eingerichtet, so erscheint nun beim ersten Start von AnyDesk ein Tutorial, welches Ihnen die Bedienung von AnyDesk unter Android nahe bringt.
+Wurde alles eingerichtet, so erscheint nun beim ersten Start von AnyDesk ein Tutorial, welches Ihnen die Bedienung von AnyDesk unter Android nahe bringt. Bei den verschiedenen Tutorialhinweisen tippen Sie einfach immer auf den Bildschirm damit es weiter geht.
 
-AnyDesk-Tutorial-Menü
+![AnyDesk Tutorial Menü](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Menü.png "AnyDesk Tutorial Menü")
 
-AnyDesk-Tutorial-Verbindungsstatus
+![AnyDesk Tutorial Verbindungsstatus](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbindungsstatus.png "AnyDesk Tutorial Verbindungsstatus")
 
-AnyDesk-Tutorial-IhreAdresse
+![AnyDesk Tutorial Ihre Adresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-IhreAdresse.png "AnyDesk Tutorial Ihre Adresse")
 
-AnyDesk-Tutorial-Zieladresse
+![AnyDesk Tutorial Zieladresse](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Zieladresse.png "AnyDesk Tutorial Zieladresse")
 
-AnyDesk-Tutorial-Verbinden
+![AnyDesk Tutorial Verbinden](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Tutorial-Verbinden.png "AnyDesk Tutorial Verbinden")
 
-AnyDesk-Tutorial-Schnellwahl
+![AnyDesk Tutorial Schnellwahl](Bilder/AnyDesk/Android/AnyDesk-Tutorial-Schnellwahl.png "AnyDesk Tutorial Schnellwahl")
 
 ### AnyDesk Grundmaske
 
-im Han
+Wurde alles korrekt eingerichtet und das Tutorial bereits durchlaufen, meldet sich AnyDesk in Zukunft mit diesem Bildschirm:
 
-![Bedienungshilfen AnyDesk Control Service An](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Grundmaske.png "Bedienungshilfen AnyDesk Control Service an")
+![AnyDesk Grundmaske](Bilder/AnyDesk/Android/25Prozent/AnyDesk-Grundmaske.png "AnyDesk Grundmaske")
+
+Für Fernwartungen geben Sie uns bitte immer Ihre Adresse durch, damit wir uns mit Ihrem Gerät verbinden können.
 
 
+Aufnehmen oder Streamen mit der App "AnyDesk" starten?
 
+Die App "AnyDesk" erhält Zugriff auf alle Informationen, die auf deinem Bildschirm sichtbar sind oder von deinem Gerät wiedergegeben werden, während du aufnimmst oder streamst. Dazu gehören beispielsweise Passwörter, Zahlungsdetails, Fotos, Nachrichten und Audioinhalte.
+
+<Abbrechen> <Jetzt starten>
+
+### AnyDesk eingehende Verbindung zulassen
+
+AnyDesk-Verbindung-Sicherheitshinweis1
+
+AnyDesk-Verbindung-Sicherheitshinweis2
+
+AnyDesk-Verbindung-Sicherheitshinweis1-akzeptiert
+
+AnyDesk-Verbindung-Eingehend
+
+AnyDesk-Verbindung-Aktiv
+
+### AnyDesk Sitzung beenden
+
+Zum Beenden von AnyDesk auf Ihrem Gerät gibt es verschiedene Möglichkeiten. Die einfachste ist, einfach AnyDesk mittels AnyDesk-Symbol vom Startbildschirm nochmal aufzurufen. Hier findet man dann die aktuelle Sitzung und kann diese beenden.
 

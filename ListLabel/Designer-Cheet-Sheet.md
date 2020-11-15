@@ -8,7 +8,7 @@ Bei PDF-Dateien sollte der Seitenumbruch im PDF-Objekt auf Nein gestellt werden,
 
 Um Felder mit variablem Inhalt mit einer Hintergrundfarbe versehen zu können, muss man RTF-Felder verwenden. Allerdings müssen in diesem Fall beim RTF-Feld der Seitenumbruch auf Nein gestellt werden, sonst erscheint das RTF-Feld nur auf der ersten Seite.
 
-Kommentarfunktion nutzen! Inline mittels /* und */ am Zeilenende einfach /*
+Kommentarfunktion nutzen! Inline mittels /* und \*/ am Zeilenende einfach /*
 
 Bei unerklärlichen Phänomenen, wie fehlende Transparenz oder ein Zeichensatz der immer noch auftaucht, obwohl nirgends mehr zu sehen, auch den Berichtscontainer bei der Berichtsstruktur anklicken und überprüfen!
 

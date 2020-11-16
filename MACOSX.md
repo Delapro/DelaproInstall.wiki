@@ -10,9 +10,9 @@ https://virtualbox.org
 
 Im Terminal 
 
-'''cmd
+```Shell
 sudo spctl --master-disable
-'''
+```
 
 ausführen und Systemeinstellungen->Sicherheit öffnen. Im Register Allgemein sollten bei "Apps-Download erlauben von" sollte ein dritter Punkt Überall/Anywhere auftauchen. Ansonsten Mac neu starten, bzw. Systemeinstellungen einmal zwangsbeenden.
 
@@ -28,9 +28,9 @@ Bei weiteren Problemen mit der Installation hier schauen: https://forums.virtual
 
 Im Terminal 
 
-'''cmd
+```Shell
 sudo spctl --master-enable
-'''
+```
 
 ausführen und Systemeinstellungen->Sicherheit öffnen. Im Register Allgemein sollten bei "Apps-Download erlauben von" nur noch zwei Punkte auftauchen.
 
@@ -46,3 +46,26 @@ In VirtualBox legt man ganz normal eine virtuelle Maschine an. Man sollte mind. 
 
 Die VM startet man und richtet dann Windows 10 Pro ein. Als Benutzer sollter ein lokaler Benutzer angelegt werden. Ist die VM komplett eingerichtet, spielt man die Windows 10 Updates ein. Sinnvoll ist evtl. noch den Namen des Windows 10 Rechner in einen sinnvollen Namen umzuändern.
 
+# Sonstiges
+
+Bei Big Sur benötigt man mindestens Version 6.1.16 von VirtualBox. Die 3D-Unterstützung sollte deaktiviert werden, wegen unnötigen Abstürzen.
+
+# Bei Netzwerkproblemen Paketmitschnitt aktivieren
+Als normaler Nutzer im Terminal ohne Rootrechte, die VMs auflisten
+
+```Shell
+VBoxManage list vms
+```
+
+dann Paketmitschnitt bei betreffender VM aktivieren
+
+```Shell
+VBoxManage modifyvm <VM-Name> --nictrace1 on --nictracefile /Users/<Benutzer>/VMCapture.pcap
+VirtualBoxVM -startcm <VM-Name>
+```
+
+Mitschneiden wieder ausschalten
+
+```Shell
+VBoxManage modifyvm <VM-Name> --nictrace1 off
+```

@@ -2,9 +2,9 @@ Neuer Eintrag
 
 [![Beispielbild](Testbild.png)](Testbild.png "Mein Titel")
 
-[![Beispielbild im Unterverzeichnis](Bilder/TestBild2.png)](Bilder/Test Bild2.png)
+[![Beispielbild im Unterverzeichnis](Bilder/TestBild2.png)](Bilder/Test Bild2.png "nix")
 
-![Alternative Text](Bilder/TestBild2.png "Hinweis zum Bild")
+![Alternativer Text](Bilder/TestBild2.png "Hinweis zum Bild")
 
 Eintrag per Referenz:
 
@@ -21,4 +21,4 @@ Daneben kann man auch spezielle Zeichen verwenden, wie z. B. :+1:, welches mitte
 
 Dann gibts natürlich noch SVG:
 
-![Ein alternativer Text zum McEasy Logo und Schriftzug](Bilder/McEasy und easy innovative software Schriftzug Vektoren 2 - perfekt.svg "Mceasy Logo und Schriftzug")
+![Ein alternativer Text zum McEasy Logo und Schriftzug](Bilder/McEasy_und_easy_innovative_software_Schriftzug_Vektoren_2_-_perfekt_-_Kopie.svg "SVG-McEasy Bild")

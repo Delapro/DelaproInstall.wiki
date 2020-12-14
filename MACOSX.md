@@ -50,6 +50,10 @@ Die VM startet man und richtet dann Windows 10 Pro ein. Als Benutzer sollter ein
 
 Bei Big Sur benötigt man mindestens Version 6.1.16 von VirtualBox. Die 3D-Unterstützung sollte deaktiviert werden, wegen unnötigen Abstürzen.
 
+# Tastatur
+
+Das @-Zeichen von der Mac-Tastatur aus, bekommt man mittels der rechten ALT-Taste (Option) und Q.
+
 # Bei Netzwerkproblemen Paketmitschnitt aktivieren
 Als normaler Nutzer im Terminal ohne Rootrechte, die VMs auflisten
 

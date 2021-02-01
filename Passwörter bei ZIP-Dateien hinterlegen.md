@@ -6,7 +6,7 @@ Es kann manchmal für den Empfänger von verschlüsselten Zip-Dateien (ZipCrypto
 
 WinRAR 6 (https://www.winrar.de) bietet die Möglichkeit über den Menüpunkt **Datei->Standardpasswort setzen** die Möglichkeit beliebige Passwörter für die ZIP-Dateien zu hinterlegen. Es öffnet sich ein Dialog, in dem geht man auf **Passwörter verwalten**, nun erscheint evtl. noch ein Hinweis, anschließend kann man die Passwörter hinterlegen:
 
-![Bild, WinRAR Passwörter hinterlegen](Bilder/WinRAR-mehrere_Passwoerter_hinterlegen.png "WinRAR Passwörter hinterlegen")
+![Bild, WinRAR Passwörter hinterlegen](Bilder/WinRAR-mehrere_Passwoerter_hinterlegen.PNG "WinRAR Passwörter hinterlegen")
 
 Es werden üblicherweise zwei Archivmasken verwendet.
 

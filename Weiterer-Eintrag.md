@@ -2,7 +2,7 @@ Neuer Eintrag
 
 [![Beispielbild](Testbild.png)](Testbild.png "Mein Titel")
 
-[![Beispielbild im Unterverzeichnis](Bilder/TestBild2.png)](Bilder/Test Bild2.png "nix")
+[![Beispielbild im Unterverzeichnis](Bilder/TestBild2.png)](Bilder/TestBild2.png "nix")
 
 ![Alternativer Text](Bilder/TestBild2.png "Hinweis zum Bild")
 

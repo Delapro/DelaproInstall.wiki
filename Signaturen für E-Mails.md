@@ -36,3 +36,8 @@ Fündig wird man im Pfad
 cd $env:AppData\Microsoft\Signatures
 
 ```
+
+## Mögliche Probleme
+
+Umlautprobleme: unbedingt die Dateien als ANSI-Dateien abspeichern
+Text taucht als Anhang auf: XMAPI aktivieren

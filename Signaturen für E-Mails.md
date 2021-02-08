@@ -41,3 +41,4 @@ cd $env:AppData\Microsoft\Signatures
 
 Umlautprobleme: unbedingt die Dateien als ANSI-Dateien abspeichern
 Text taucht als Anhang auf: XMAPI aktivieren
+HTML-Konvertierung von Word in Standard-HTML: In Outlook eine E-Mail mit der Signatur wegsenden, dann in Gesendete Objekte gehen, E-Mail öffnen bei Aktionen den Quelltext anzeigen lassen. Hier kann man am einfachsten den vereinfachten HTML-Source herauskopieren.

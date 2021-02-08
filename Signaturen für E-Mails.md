@@ -27,3 +27,12 @@ Bei komplizierteren HTML-Signaturen kann man diese auch direkt in eine Datei sch
 > Die verwendung von RTF wird nicht empfohlen, da hier eher Schwierigkeiten mit Empfängern auftreten können. Z. B. zeigt Thunderbird Grafiken von RTF-Signaturen nicht an.
 
 > Die Dateiendung der Signaturdatei spielt keine Rolle, erst der Inhalt der Datei entscheidet über HTML, RTF oder Text.
+
+## Wo findet man die Signaturdateien von Outlook?
+
+Fündig wird man im Pfad
+
+```Powershell
+cd $env:AppData\Microsoft\Signatures
+
+```

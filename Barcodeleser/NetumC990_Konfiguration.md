@@ -1,12 +1,27 @@
 # Konfiguration des Netum C990 Barcodelesers
 
-## Reset des Barcodelesers druchführen
+## Reset des Barcodelesers durchführen
 
 ![C990 Reset](Bilder/Barcodeleser/Netum/C990/C990-Init-1.svg "SVG-C990 Reset")
 
+
 ![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup")
 
+
 ![C990 FactoryDefault](Bilder/Barcodeleser/Netum/C990/C990-Factory-Default.svg "SVG-C990 Factory Default")
+
+
+![C990 SerialPort](Bilder/Barcodeleser/Netum/C990/C990-SerialPort-Mode.svg "SVG-C990 SerialPort")
+
+
+![C990 Baudrate](Bilder/Barcodeleser/Netum/C990/C990-Baudrate-19200.svg "SVG-C990 Baudrate 19200")
+
+
+![C990 TerminateCharacter](Bilder/Barcodeleser/Netum/C990/C990-TerminateCharacter-CR.svg "SVG-C990 Terminate Character CR")
+
+
+![C990 DeutscheTastatur](Bilder/Barcodeleser/Netum/C990/C990-Deutsche-Tastatur.svg "SVG-C990 Deutsche-Tastatur")
+
 
 ![C990 ExitSetup](Bilder/Barcodeleser/Netum/C990/C990-Exit-Setup.svg "SVG-C990 Exit-Setup")
 

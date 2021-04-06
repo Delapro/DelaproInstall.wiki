@@ -7,22 +7,22 @@
 ### Enter Setup
 ![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup")
 
-
+### Werkseinstellungen
 ![C990 FactoryDefault](Bilder/Barcodeleser/Netum/C990/C990-Factory-Default.svg "SVG-C990 Factory Default")
 
-
+### Serielle Schnittstelle aktivieren
 ![C990 SerialPort](Bilder/Barcodeleser/Netum/C990/C990-SerialPort-Mode.svg "SVG-C990 SerialPort")
 
-
+### Baudrate 19200 einstellen
 ![C990 Baudrate](Bilder/Barcodeleser/Netum/C990/C990-Baudrate-19200.svg "SVG-C990 Baudrate 19200")
 
-
+### Zeilenende-Zeichen CR setzen
 ![C990 TerminateCharacter](Bilder/Barcodeleser/Netum/C990/C990-TerminateCharacter-CR.svg "SVG-C990 Terminate Character CR")
 
-
+### Deutsche Tastatur aktivieren
 ![C990 DeutscheTastatur](Bilder/Barcodeleser/Netum/C990/C990-Deutsche-Tastatur.svg "SVG-C990 Deutsche-Tastatur")
 
-
+### Setup verlassen
 ![C990 ExitSetup](Bilder/Barcodeleser/Netum/C990/C990-Exit-Setup.svg "SVG-C990 Exit-Setup")
 
 

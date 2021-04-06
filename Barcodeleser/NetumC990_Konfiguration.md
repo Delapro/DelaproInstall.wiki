@@ -4,7 +4,7 @@
 
 ![C990 Reset](Bilder/Barcodeleser/Netum/C990/C990-Init-1.svg "SVG-C990 Reset")
 
-
+### Enter Setup
 ![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup")
 
 

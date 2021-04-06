@@ -1,7 +1,7 @@
 # Konfiguration des Netum C990 Barcodelesers
 
 
-![Ein alternativer Text zum McEasy Logo und Schriftzug](Bilder/McEasy_und_easy_innovative_software_Schriftzug_Vektoren_2_-_perfekt_-_Kopie.svg "SVG-McEasy Bild")
+![C990 Reset](Bilder/Netum/C990/C990-Init-1.svg "SVG-C990 Reset")
 
 
 ## Erstellung der obigen Barcodes

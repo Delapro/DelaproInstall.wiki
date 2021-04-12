@@ -25,6 +25,11 @@
 ### Setup verlassen
 ![C990 ExitSetup](Bilder/Barcodeleser/Netum/C990/C990-Exit-Setup.svg "SVG-C990 Exit-Setup")
 
+### zusätzliche deutsche Tastatur aktivieren
+![C990 GerTastatur](Bilder/Barcodeleser/Netum/C990/C990-Deutsche-Tastatur-Direkt.svg "SVG-C990 deutsche Tastatur")
+
+### Zum Testen der korrekten Tastatureinstellung:
+![C990 easyDatamatrixTest](Bilder/Barcodeleser/Netum/C990/EasyTest-Datamatrix-Umlaute.svg "SVG-Easy Datamatrix Umlaute Test")
 
 ## Erstellung der obigen Barcodes
 
@@ -42,5 +47,11 @@
 .\zint.exe -o C990-Storage-Transfer-Memory.svg --barcode=20 -d '%#TXMEM'
 .\zint.exe -o C990-Storage-Total-Count.svg --barcode=20 -d '%#+TCNT'
 .\zint.exe -o C990-Deutsche-Tastatur-Direkt.svg --barcode=20 -d '$LAN#GE'
+.\zint.exe -o C990-AIM-aktivieren.svg --barcode=71 -d '$D1'
+.\zint.exe -o C990-AIM-deaktivieren.svg --barcode=71 -d '$D0'
+.\zint.exe -o C990-TerminateCharacter-CR-LF.svg --barcode=71 -d 'TC02'
+.\zint.exe -o C990-USB-COM-Port-Emulation.svg --barcode=20 -d '%#IFSO$3'
+# Test Barcodes:
+.\zint.exe -o EasyTest-Datamatrix-Umlaute.svg --barcode=71 -d 'Easy#'
 ```
 

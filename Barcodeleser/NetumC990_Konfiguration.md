@@ -28,6 +28,9 @@
 ### zusätzliche deutsche Tastatur aktivieren
 ![C990 GerTastatur](Bilder/Barcodeleser/Netum/C990/C990-Deutsche-Tastatur-Direkt.svg "SVG-C990 deutsche Tastatur")
 
+### USB-VCOM aktivieren
+![C990 GerTastatur](Bilder/Barcodeleser/Netum/C990/C990-USB-COM-Port-Emulation.svg "SVG-C990 deutsche Tastatur")
+
 ### Zum Testen der korrekten Tastatureinstellung:
 ![C990 easyDatamatrixTest](Bilder/Barcodeleser/Netum/C990/EasyTest-Datamatrix-Umlaute.svg "SVG-Easy Datamatrix Umlaute Test")
 

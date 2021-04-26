@@ -67,36 +67,47 @@
 
 ### USB COM-Schnittstelle aktivieren
 ![C990 USB COM aktivieren](Bilder/Barcodeleser/Netum/C990/C990-USB-COM-Port-Emulation.svg "SVG-USB COM aktivieren")
+&nbsp;
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
-
-
-
-
-
-
-
+&nbsp; 
 
 ### Storagemodus abschalten und normalen Modus aktivieren
 ![C990 Storage Normal](Bilder/Barcodeleser/Netum/C990/C990-Storage-Normal-Mode.svg "SVG-Storage Normal")
+&nbsp;
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
+&nbsp; 
 
-
-
+&nbsp; 
 
 ### Storagemodus aktivieren
 ![C990 Storage Mode](Bilder/Barcodeleser/Netum/C990/C990-Storage-Inventory-Mode.svg "SVG-Storage Mode")

@@ -22,7 +22,7 @@
 &nbsp; 
 
 ### Storage Anzahl ausgeben
-![C990 Storage Counter](Bilder/Barcodeleser/Netum/C990/C990-USB-HID-Keyboard.svg "SVG-Storage Counter")
+![C990 Storage Counter](Bilder/Barcodeleser/Netum/C990/C990-Storage-Total-Count.svg "SVG-Storage Counter")
 &nbsp;
 
 &nbsp; 

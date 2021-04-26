@@ -42,6 +42,7 @@
 .\zint.exe -o C990-Factory-Default.svg --barcode=71 -d '%++%'
 .\zint.exe -o C990-SerialPort-Mode.svg --barcode=71 -d 'OP01'
 .\zint.exe -o C990-Baudrate-19200.svg --barcode=71 -d 'BR02'
+.\zint.exe -o C990-Baudrate-115200.svg --barcode=71 -d 'BR05'
 .\zint.exe -o C990-TerminateCharacter-CR.svg --barcode=71 -d 'TC03'
 .\zint.exe -o C990-Exit-Setup.svg --barcode=71 -d '%$$%'
 .\zint.exe -o C990-Deutsche-Tastatur.svg --barcode=71 -d 'KM05'
@@ -54,6 +55,7 @@
 .\zint.exe -o C990-AIM-deaktivieren.svg --barcode=71 -d '$D0'
 .\zint.exe -o C990-TerminateCharacter-CR-LF.svg --barcode=71 -d 'TC02'
 .\zint.exe -o C990-USB-COM-Port-Emulation.svg --barcode=20 -d '%#IFSO$3'
+.\zint.exe -o C990-USB-HID-Keyboard.svg --barcode=20 -d '%#IFSO$2'
 # Test Barcodes:
 .\zint.exe -o EasyTest-Datamatrix-Umlaute.svg --barcode=71 -d 'Easy#'
 ```

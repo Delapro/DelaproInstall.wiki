@@ -265,6 +265,51 @@
 
 &nbsp; 
 
+### AIM aktivieren
+![C990 AIMAktivieren](Bilder/Barcodeleser/Netum/C990/C990-AIM-aktivieren.svg "SVG-C990 AIM aktivieren")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+### AIM deaktivieren
+![C990 AIMDeaktivieren](Bilder/Barcodeleser/Netum/C990/C990-AIM-deaktivieren.svg "SVG-C990 AIM deaktivieren")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+
 ## Erstellung der obigen Barcodes
 
 ```Powershell

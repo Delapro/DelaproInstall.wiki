@@ -3,33 +3,223 @@
 ## Reset des Barcodelesers durchführen
 
 ![C990 Reset](Bilder/Barcodeleser/Netum/C990/C990-Init-1.svg "SVG-C990 Reset")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Enter Setup
 ![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Werkseinstellungen
 ![C990 FactoryDefault](Bilder/Barcodeleser/Netum/C990/C990-Factory-Default.svg "SVG-C990 Factory Default")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Serielle Schnittstelle aktivieren
 ![C990 SerialPort](Bilder/Barcodeleser/Netum/C990/C990-SerialPort-Mode.svg "SVG-C990 SerialPort")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Baudrate 19200 einstellen
 ![C990 Baudrate](Bilder/Barcodeleser/Netum/C990/C990-Baudrate-19200.svg "SVG-C990 Baudrate 19200")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Zeilenende-Zeichen CR setzen
 ![C990 TerminateCharacter](Bilder/Barcodeleser/Netum/C990/C990-TerminateCharacter-CR.svg "SVG-C990 Terminate Character CR")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Deutsche Tastatur aktivieren
 ![C990 DeutscheTastatur](Bilder/Barcodeleser/Netum/C990/C990-Deutsche-Tastatur.svg "SVG-C990 Deutsche-Tastatur")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Setup verlassen
 ![C990 ExitSetup](Bilder/Barcodeleser/Netum/C990/C990-Exit-Setup.svg "SVG-C990 Exit-Setup")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### zusätzliche deutsche Tastatur aktivieren
 ![C990 GerTastatur](Bilder/Barcodeleser/Netum/C990/C990-Deutsche-Tastatur-Direkt.svg "SVG-C990 deutsche Tastatur")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### USB-VCOM aktivieren
 ![C990 GerTastatur](Bilder/Barcodeleser/Netum/C990/C990-USB-COM-Port-Emulation.svg "SVG-C990 deutsche Tastatur")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ### Zum Testen der korrekten Tastatureinstellung:
 ![C990 easyDatamatrixTest](Bilder/Barcodeleser/Netum/C990/EasyTest-Datamatrix-Umlaute.svg "SVG-Easy Datamatrix Umlaute Test")

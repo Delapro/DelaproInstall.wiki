@@ -223,6 +223,47 @@
 
 ### Zum Testen der korrekten Tastatureinstellung:
 ![C990 easyDatamatrixTest](Bilder/Barcodeleser/Netum/C990/EasyTest-Datamatrix-Umlaute.svg "SVG-Easy Datamatrix Umlaute Test")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+### Inventory Mode aktivieren
+![C990 InventoryMode](Bilder/Barcodeleser/Netum/C990/C990-Storage-Inventory-Mode.svg "SVG-C990 Inventory Mode aktivieren")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
 
 ## Erstellung der obigen Barcodes
 

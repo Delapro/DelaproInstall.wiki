@@ -352,8 +352,8 @@
 .\zint.exe -o C990-AIM-aktivieren.svg --barcode=71 -d '$D1'
 .\zint.exe -o C990-AIM-deaktivieren.svg --barcode=71 -d '$D0'
 .\zint.exe -o C990-TerminateCharacter-CR-LF.svg --barcode=71 -d 'TC02'
-.\zint.exe -o C990-USB-COM-Port-Emulation.svg --barcode=20 -d '%#IFSO$3'
-.\zint.exe -o C990-USB-HID-Keyboard.svg --barcode=20 -d '%#IFSO$2'
+.\zint.exe -o C990-USB-COM-Port-Emulation.svg --barcode=20 -d '%#IFSNO$3'
+.\zint.exe -o C990-USB-HID-Keyboard.svg --barcode=20 -d '%#IFSNO$2'
 # Test Barcodes:
 .\zint.exe -o EasyTest-Datamatrix-Umlaute.svg --barcode=71 -d 'Easy#'
 ```

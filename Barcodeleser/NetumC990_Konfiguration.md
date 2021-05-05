@@ -155,6 +155,28 @@
 
 &nbsp; 
 
+### AIM aktivieren
+![C990 AIMAktivieren](Bilder/Barcodeleser/Netum/C990/C990-AIM-aktivieren.svg "SVG-C990 AIM aktivieren")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
 ### Setup verlassen
 ![C990 ExitSetup](Bilder/Barcodeleser/Netum/C990/C990-Exit-Setup.svg "SVG-C990 Exit-Setup")
 &nbsp;
@@ -200,7 +222,7 @@
 &nbsp; 
 
 ### USB-VCOM aktivieren
-![C990 GerTastatur](Bilder/Barcodeleser/Netum/C990/C990-USB-COM-Port-Emulation.svg "SVG-C990 deutsche Tastatur")
+![C990 USBVCOM](Bilder/Barcodeleser/Netum/C990/C990-USB-COM-Port-Emulation.svg "SVG-C990 USB VCom aktivieren")
 &nbsp;
 
 &nbsp; 

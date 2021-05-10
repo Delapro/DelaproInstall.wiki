@@ -16,4 +16,4 @@
 
 ### Referenzbarcodes
 
-![Referenzbarcodes](Bilder/MDR/Referenzbarcodes Avery 32x10.svg "Referenzbarcodes")
+![Referenzbarcodes](Bilder/MDR/Referenzbarcodes_Avery_32x10.svg "Referenzbarcodes")

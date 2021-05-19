@@ -8,9 +8,9 @@
 
 ### Spezialfall aufgeteilte HIBC-Barcodes
 
-![Beispiel-HIBC-Primary](Bilder/MDR/HIBC-Ivoclar-Primary.svg "Beispiel-HIBC-Primary")
+![Beispiel-HIBC-Primary](Bilder/MDR/HIBC-Ivoclar-Primary-Sample.svg "Beispiel-HIBC-Primary")
 
-![Beispiel-HIBC-Secondary](Bilder/MDR/HIBC-Ivoclar-Secondary.svg "Beispiel-HIBC-Secondary")
+![Beispiel-HIBC-Secondary](Bilder/MDR/HIBC-Ivoclar-Secondary-Sample.svg "Beispiel-HIBC-Secondary")
 
 ### Symbole
 

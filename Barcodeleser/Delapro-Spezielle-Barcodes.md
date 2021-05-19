@@ -42,7 +42,7 @@
 &nbsp; 
 
 &nbsp; 
-![C990InterneSoftwareversion](Bilder/Barcodeleser/Netum/C990/C990-interneSoftwareVersion-neu.svg "C990 interne Software Barcode")
+![C990InterneSoftwareversion](Bilder/Barcodeleser/Netum/C990/C990-interneSoftwareInfo-neu.svg "C990 interne Software Barcode")
 &nbsp;
 
 &nbsp; 

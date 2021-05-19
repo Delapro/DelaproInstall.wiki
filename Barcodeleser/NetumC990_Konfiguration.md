@@ -222,6 +222,7 @@
 &nbsp; 
 
 Notepad öffnen
+[Notepad öffnen](file:///c:/windows/notepad.exe)
 
 ### Zum Testen der korrekten Tastatureinstellung:
 ![C990 easyDatamatrixTest](Bilder/Barcodeleser/Netum/C990/EasyTest-Datamatrix-Umlaute.svg "SVG-Easy Datamatrix Umlaute Test")

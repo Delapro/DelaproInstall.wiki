@@ -315,6 +315,8 @@ Notepad öffnen
 .\zint.exe -o C990-USB-HID-Keyboard.svg --barcode=20 -d '%#IFSNO$2'
 # Test Barcodes:
 .\zint.exe -o EasyTest-Datamatrix-Umlaute.svg --barcode=71 -d 'Easy#'
+.\zint.exe -o HIBC-Ivoclar-Primary-Sample.svg --barcode=98 -d 'DVIV572812AN1'
+.\zint.exe -o HIBC-Ivoclar-Secondary-Sample.svg --barcode=98 -d '$$3210830XL2389L'
 # spezielle Barcodes:
 # DLP-Storno zur Stornierung des vorhergehenden Barcodes
 .\zint.exe -o easy-DLP-Storno.svg --barcode=71 -d '.2Y'

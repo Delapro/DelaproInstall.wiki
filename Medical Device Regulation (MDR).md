@@ -6,6 +6,12 @@
 
 ![UDI-Symbol](Bilder/MDR/UDI-Symbol-Eigenbau.svg "UDI-Symbol")
 
+### Spezialfall aufgeteilte HIBC-Barcodes
+
+![Beispiel-HIBC-Primary](Bilder/MDR/HIBC-Ivoclar-Primary.svg "Beispiel-HIBC-Primary")
+
+![Beispiel-HIBC-Secondary](Bilder/MDR/HIBC-Ivoclar-Secondary.svg "Beispiel-HIBC-Secondary")
+
 ### Symbole
 
 ![REF-Symbol](Bilder/MDR/catalogue-REF.svg "REF-Symbol")

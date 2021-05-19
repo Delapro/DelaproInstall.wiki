@@ -221,27 +221,7 @@
 
 &nbsp; 
 
-### USB-VCOM aktivieren
-![C990 USBVCOM](Bilder/Barcodeleser/Netum/C990/C990-USB-COM-Port-Emulation.svg "SVG-C990 USB VCom aktivieren")
-&nbsp;
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
+Notepad öffnen
 
 ### Zum Testen der korrekten Tastatureinstellung:
 ![C990 easyDatamatrixTest](Bilder/Barcodeleser/Netum/C990/EasyTest-Datamatrix-Umlaute.svg "SVG-Easy Datamatrix Umlaute Test")
@@ -265,52 +245,31 @@
 
 &nbsp; 
 
+### USB-VCOM aktivieren
+![C990 USBVCOM](Bilder/Barcodeleser/Netum/C990/C990-USB-COM-Port-Emulation.svg "SVG-C990 USB VCom aktivieren")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+
 ### Inventory Mode aktivieren
 ![C990 InventoryMode](Bilder/Barcodeleser/Netum/C990/C990-Storage-Inventory-Mode.svg "SVG-C990 Inventory Mode aktivieren")
-&nbsp;
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-### AIM aktivieren
-![C990 AIMAktivieren](Bilder/Barcodeleser/Netum/C990/C990-AIM-aktivieren.svg "SVG-C990 AIM aktivieren")
-&nbsp;
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-&nbsp; 
-
-### AIM deaktivieren
-![C990 AIMDeaktivieren](Bilder/Barcodeleser/Netum/C990/C990-AIM-deaktivieren.svg "SVG-C990 AIM deaktivieren")
 &nbsp;
 
 &nbsp; 
@@ -358,6 +317,6 @@
 .\zint.exe -o EasyTest-Datamatrix-Umlaute.svg --barcode=71 -d 'Easy#'
 # spezielle Barcodes:
 # DLP-Storno zur Stornierung des vorhergehenden Barcodes
-.\zint.exe -o easy-DLP-Storno.svg --barcode=71 -d '.Y2'
+.\zint.exe -o easy-DLP-Storno.svg --barcode=71 -d '.2Y'
 ```
 

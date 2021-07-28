@@ -62,3 +62,23 @@
 &nbsp; 
 
 &nbsp; 
+![C990InternerZustand](Bilder/Barcodeleser/Netum/C990/C990-Internen-Status-ausgeben.svg "C990 Internen Status ausgeben")
+&nbsp;
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 
+
+&nbsp; 

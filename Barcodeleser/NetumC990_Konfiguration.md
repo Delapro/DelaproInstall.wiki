@@ -316,6 +316,7 @@ Notepad öffnen
 .\zint.exe -o C990-USB-HID-Keyboard.svg --barcode=20 -d '%#IFSNO$2'
 .\zint.exe -o C990-SoftwareVersion.svg --barcode=20 -d '$SW#VER'
 .\zint.exe -o C990-interneSoftwareInfo.svg --barcode=71 -d '%+RdCID+%'
+.\zint.exe -o C990-Internen-Status-ausgeben.svg --barcode=20 -d '%#IFSNO$5'
 # Test Barcodes:
 .\zint.exe -o EasyTest-Datamatrix-Umlaute.svg --barcode=71 -d 'Easy#'
 .\zint.exe -o HIBC-Ivoclar-Primary-Sample.svg --barcode=98 -d 'DVIV572812AN1'

@@ -42,6 +42,7 @@
 &nbsp; 
 
 &nbsp; 
+## interne Software-/Barcodeinformation ausgeben
 ![C990InterneSoftwareversion](Bilder/Barcodeleser/Netum/C990/C990-interneSoftwareInfo-neu.svg "C990 interne Software Barcode")
 &nbsp;
 
@@ -62,6 +63,7 @@
 &nbsp; 
 
 &nbsp; 
+## internen Zustand des Speichers ausgeben
 ![C990InternerZustand](Bilder/Barcodeleser/Netum/C990/C990-Internen-Status-ausgeben.svg "C990 Internen Status ausgeben")
 &nbsp;
 

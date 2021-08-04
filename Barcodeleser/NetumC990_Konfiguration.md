@@ -324,5 +324,14 @@ Notepad öffnen
 # spezielle Barcodes:
 # DLP-Storno zur Stornierung des vorhergehenden Barcodes
 .\zint.exe -o easy-DLP-Storno.svg --barcode=71 -d '.2Y'
+#
+# Beispielbarcodes aus Dokumentation:
+.\zint.exe -o Barcode-Beispiel-Strichcode-easy.svg --barcode=20 -d 'EASY'
+.\zint.exe -o Barcode-Beispiel-Strichcode-easy.svg -t
+.\zint.exe -o Barcode-Beispiel-Datamatrix-easy.svg --barcode=71 -d 'EASY'
+.\zint.exe -o Barcode-Beispiel-QR-Code-easy.svg --barcode=58 -d 'EASY'
+.\zint.exe -o Barcode-Beispiel-CodablockF-easy.svg --barcode=74 -d 'EASY'
+.\zint.exe -o Barcode-Beispiel-CodablockF-2-easy.svg --barcode=74 -d 'EASYEASYEASYEASYEASY'
+
 ```
 

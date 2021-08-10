@@ -5,3 +5,7 @@ Anydesk ist eine Fernwartungssoftware, welche den Zugriff auf verschiedene Gerä
 ## Installation unter Android
 
 [Installation von AnyDesk über Google Playstore](AnyDesk Installation Android)
+
+## Installation unter MacOS
+
+[Installation von Anydesk auf MacOS](Anydesk Installation MacOS)

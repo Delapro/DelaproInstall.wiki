@@ -317,6 +317,11 @@ Notepad öffnen
 .\zint.exe -o C990-SoftwareVersion.svg --barcode=20 -d '$SW#VER'
 .\zint.exe -o C990-interneSoftwareInfo.svg --barcode=71 -d '%+RdCID+%'
 .\zint.exe -o C990-Internen-Status-ausgeben.svg --barcode=20 -d '%#IFSNO$5'
+.\zint.exe -o C990-Power-Off.svg --barcode=20 -d '$POWER#OFF'
+.\zint.exe -o C990-Sleep-Mode-Disable.svg --barcode=20 -d '$RF#ST00'
+.\zint.exe -o C990-Sleep-Mode-3Min.svg --barcode=20 -d '$RF#ST06' # 01=30 Sekunden, hier: 3Min.
+.\zint.exe -o C990-Module-IdleTime-Disable.svg --barcode=20 -d '%#IFSNO$:' # muss vor einem Sleep-Mode Barcode gescannt werden
+
 # Test Barcodes:
 .\zint.exe -o EasyTest-Datamatrix-Umlaute.svg --barcode=71 -d 'Easy#'
 .\zint.exe -o HIBC-Ivoclar-Primary-Sample.svg --barcode=98 -d 'DVIV572812AN1'

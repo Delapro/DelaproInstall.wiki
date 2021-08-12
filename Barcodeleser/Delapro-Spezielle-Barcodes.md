@@ -89,6 +89,9 @@
 ![C990PowerOff](Bilder/Barcodeleser/Netum/C990/C990-Power-Off.svg "C990 Power Off")
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
 
-C990-Sleep-Mode-Disable.svg
-C990-Sleep-Mode-3Min.svg
-C990-Module-IdleTime-Disable.svg
+![](Bilder/Barcodeleser/Netum/C990/C990-Sleep-Mode-Disable.svg)
+![](Bilder/Barcodeleser/Netum/C990/C990-Sleep-Mode-3Min.svg)
+![](Bilder/Barcodeleser/Netum/C990/C990-Module-IdleTime-Disable.svg)
+![](Bilder/Barcodeleser/Netum/C990/C990-Volume-Mute.svg)
+![](Bilder/Barcodeleser/Netum/C990/C990-Volume-High.svg)
+![](Bilder/Barcodeleser/Netum/C990/C990-Volume-Low.svg)

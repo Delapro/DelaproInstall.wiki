@@ -321,8 +321,8 @@ Notepad öffnen
 .\zint.exe -o C990-Sleep-Mode-Disable.svg --barcode=20 -d '$RF#ST00'
 .\zint.exe -o C990-Sleep-Mode-3Min.svg --barcode=20 -d '$RF#ST06' # 01=30 Sekunden, hier: 3Min.
 .\zint.exe -o C990-Module-IdleTime-Disable.svg --barcode=20 -d '%#IFSNO$:' # muss vor einem Sleep-Mode Barcode gescannt werden
-.\zint.exe -o C990-Volume-High.svg --barcode=20 -d '$BUZZ#1'
 .\zint.exe -o C990-Volume-Mute.svg --barcode=20 -d '$BUZZ#0'
+.\zint.exe -o C990-Volume-High.svg --barcode=20 -d '$BUZZ#1'
 .\zint.exe -o C990-Volume-Low.svg --barcode=20 -d '$BUZZ#'  # wirklich?!?!?
 
 # Test Barcodes:

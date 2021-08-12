@@ -101,4 +101,4 @@
 ![](Bilder/Barcodeleser/Netum/C990/C990-Volume-High.svg)
 ## C990 Volume Low
 ![](Bilder/Barcodeleser/Netum/C990/C990-Volume-Low.svg)
-wirklkich?!?
+wirklich?!?

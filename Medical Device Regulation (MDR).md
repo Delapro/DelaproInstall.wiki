@@ -1,5 +1,28 @@
 ## Verschiedene Hinweise zur MDR
 
+### Barcodetypen
+
+#### Strichcodes
+
+![Barcode-Beispiel-Strichcode](Bilder/MDR/Barcode-Beispiel-Strichcode-easy.svg "Barcode-Beispiel-Strichcode")
+![Barcode-Beispiel-Strichcode-Markant](Bilder/MDR/Barcode-Beispiel-Strichcode-easy-Markant.svg "Barcode-Beispiel-Strichcode-Markant")
+
+#### 2D Codes
+
+![Barcode-Beispiel-QR-Code](Bilder/MDR/Barcode-Beispiel-QR-Code-easy.svg "Barcode-Beispiel-QR-Code")
+![Barcode-Beispiel-QR-Code-Markant](Bilder/MDR/Barcode-Beispiel-QR-Code-easy-Markant.svg "Barcode-Beispiel-QR-Code-Markant")
+
+
+![Barcode-Beispiel-Datamatrix](Bilder/MDR/Barcode-Beispiel-Datamatrix-easy.svg "Barcode-Beispiel-Datamatrix")
+![Barcode-Beispiel-Datamatrix-Markant](Bilder/MDR/Barcode-Beispiel-Datamatrix-easy-Markant.svg "Barcode-Beispiel-Datamatrix-Markant")
+
+
+#### nicht unterstütze 2D Codes
+
+![Barcode-Beispiel-Datamatrix](Bilder/MDR/Barcode-Beispiel-CodablockF-easy.svg "Barcode-Beispiel-Datamatrix")
+![Barcode-Beispiel-Datamatrix-Markant](Bilder/MDR/Barcode-Beispiel-CodablockF-easy-Markant.svg "Barcode-Beispiel-Datamatrix-Markant")
+
+
 ### Barcodepriorität
 
 ![HIBC-Symbol](Bilder/MDR/HIBC-Symbol-Eigenbau.svg "HIBC-Symbol")

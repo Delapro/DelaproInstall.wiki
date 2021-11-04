@@ -5,21 +5,25 @@
 #### Strichcodes
 
 ![Barcode-Beispiel-Strichcode](Bilder/MDR/Barcode-Beispiel-Strichcode-easy.svg "Barcode-Beispiel-Strichcode")
+&nbsp; 
 ![Barcode-Beispiel-Strichcode-Markant](Bilder/MDR/Barcode-Beispiel-Strichcode-easy-Markant.svg "Barcode-Beispiel-Strichcode-Markant")
 
 #### 2D Codes
 
 ![Barcode-Beispiel-QR-Code](Bilder/MDR/Barcode-Beispiel-QR-Code-easy.svg "Barcode-Beispiel-QR-Code")
+&nbsp; 
 ![Barcode-Beispiel-QR-Code-Markant](Bilder/MDR/Barcode-Beispiel-QR-Code-easy-Markant.svg "Barcode-Beispiel-QR-Code-Markant")
 
 
 ![Barcode-Beispiel-Datamatrix](Bilder/MDR/Barcode-Beispiel-Datamatrix-easy.svg "Barcode-Beispiel-Datamatrix")
+&nbsp; 
 ![Barcode-Beispiel-Datamatrix-Markant](Bilder/MDR/Barcode-Beispiel-Datamatrix-easy-Markant.svg "Barcode-Beispiel-Datamatrix-Markant")
 
 
 #### nicht unterstütze 2D Codes
 
 ![Barcode-Beispiel-Datamatrix](Bilder/MDR/Barcode-Beispiel-CodablockF-easy.svg "Barcode-Beispiel-Datamatrix")
+&nbsp; 
 ![Barcode-Beispiel-Datamatrix-Markant](Bilder/MDR/Barcode-Beispiel-CodablockF-easy-Markant.svg "Barcode-Beispiel-Datamatrix-Markant")
 
 

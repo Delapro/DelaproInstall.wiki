@@ -1,76 +1,491 @@
-<?xml version="1.0" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
-   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="242" height="124" version="1.1"
-   xmlns="http://www.w3.org/2000/svg">
-   <desc>Zint Generated Symbol
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="202"
+   height="124"
+   version="1.1"
+   id="svg135"
+   sodipodi:docname="Barcode-Beispiel-CodablockF-2-easy.svg"
+   inkscape:version="1.1 (c68e22c387, 2021-05-23)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs139" />
+  <sodipodi:namedview
+     id="namedview137"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:zoom="6.2096774"
+     inkscape:cx="101.05195"
+     inkscape:cy="25.122078"
+     inkscape:window-width="1920"
+     inkscape:window-height="974"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg135" />
+  <desc
+     id="desc2">Zint Generated Symbol
    </desc>
-
-   <g id="barcode" fill="#000000">
-      <rect x="0" y="0" width="242" height="124" fill="#FFFFFF" />
-      <rect x="20.00" y="2.00" width="4.00" height="120.00" />
-      <rect x="26.00" y="2.00" width="2.00" height="120.00" />
-      <rect x="36.00" y="2.00" width="2.00" height="120.00" />
-      <rect x="42.00" y="2.00" width="2.00" height="120.00" />
-      <rect x="46.00" y="2.00" width="8.00" height="120.00" />
-      <rect x="56.00" y="2.00" width="6.00" height="120.00" />
-      <rect x="64.00" y="2.00" width="2.00" height="20.00" />
-      <rect x="74.00" y="2.00" width="2.00" height="40.00" />
-      <rect x="80.00" y="2.00" width="4.00" height="20.00" />
-      <rect x="86.00" y="2.00" width="2.00" height="120.00" />
-      <rect x="94.00" y="2.00" width="4.00" height="100.00" />
-      <rect x="100.00" y="2.00" width="2.00" height="100.00" />
-      <rect x="108.00" y="2.00" width="2.00" height="120.00" />
-      <rect x="112.00" y="2.00" width="2.00" height="100.00" />
-      <rect x="120.00" y="2.00" width="4.00" height="100.00" />
-      <rect x="130.00" y="2.00" width="4.00" height="100.00" />
-      <rect x="136.00" y="2.00" width="6.00" height="100.00" />
-      <rect x="144.00" y="2.00" width="2.00" height="100.00" />
-      <rect x="152.00" y="2.00" width="6.00" height="100.00" />
-      <rect x="160.00" y="2.00" width="4.00" height="100.00" />
-      <rect x="166.00" y="2.00" width="2.00" height="100.00" />
-      <rect x="174.00" y="2.00" width="2.00" height="60.00" />
-      <rect x="178.00" y="2.00" width="6.00" height="20.00" />
-      <rect x="190.00" y="2.00" width="4.00" height="40.00" />
-      <rect x="196.00" y="2.00" width="4.00" height="120.00" />
-      <rect x="206.00" y="2.00" width="6.00" height="120.00" />
-      <rect x="214.00" y="2.00" width="2.00" height="120.00" />
-      <rect x="218.00" y="2.00" width="4.00" height="120.00" />
-      <rect x="64.00" y="22.00" width="4.00" height="20.00" />
-      <rect x="80.00" y="22.00" width="2.00" height="20.00" />
-      <rect x="182.00" y="22.00" width="2.00" height="20.00" />
-      <rect x="64.00" y="42.00" width="2.00" height="80.00" />
-      <rect x="68.00" y="42.00" width="4.00" height="20.00" />
-      <rect x="76.00" y="42.00" width="6.00" height="40.00" />
-      <rect x="182.00" y="42.00" width="4.00" height="20.00" />
-      <rect x="188.00" y="42.00" width="2.00" height="40.00" />
-      <rect x="70.00" y="62.00" width="4.00" height="40.00" />
-      <rect x="174.00" y="62.00" width="4.00" height="40.00" />
-      <rect x="180.00" y="62.00" width="2.00" height="20.00" />
-      <rect x="78.00" y="82.00" width="6.00" height="20.00" />
-      <rect x="184.00" y="82.00" width="2.00" height="20.00" />
-      <rect x="192.00" y="82.00" width="2.00" height="20.00" />
-      <rect x="68.00" y="102.00" width="6.00" height="20.00" />
-      <rect x="78.00" y="102.00" width="4.00" height="20.00" />
-      <rect x="90.00" y="102.00" width="6.00" height="20.00" />
-      <rect x="98.00" y="102.00" width="8.00" height="20.00" />
-      <rect x="112.00" y="102.00" width="8.00" height="20.00" />
-      <rect x="122.00" y="102.00" width="6.00" height="20.00" />
-      <rect x="130.00" y="102.00" width="2.00" height="20.00" />
-      <rect x="134.00" y="102.00" width="4.00" height="20.00" />
-      <rect x="146.00" y="102.00" width="2.00" height="20.00" />
-      <rect x="152.00" y="102.00" width="8.00" height="20.00" />
-      <rect x="164.00" y="102.00" width="2.00" height="20.00" />
-      <rect x="170.00" y="102.00" width="2.00" height="20.00" />
-      <rect x="174.00" y="102.00" width="6.00" height="20.00" />
-      <rect x="182.00" y="102.00" width="4.00" height="20.00" />
-      <rect x="188.00" y="102.00" width="2.00" height="20.00" />
-      <rect x="42.00" y="21.00" width="154.00" height="2.00" />
-      <rect x="42.00" y="41.00" width="154.00" height="2.00" />
-      <rect x="42.00" y="61.00" width="154.00" height="2.00" />
-      <rect x="42.00" y="81.00" width="154.00" height="2.00" />
-      <rect x="42.00" y="101.00" width="154.00" height="2.00" />
-      <rect x="20.00" y="0.00" width="202.00" height="2.00" />
-      <rect x="20.00" y="122.00" width="202.00" height="2.00" />
-   </g>
+  <g
+     id="g350">
+    <rect
+       x="0"
+       y="2"
+       width="4"
+       height="120"
+       id="rect6"
+       style="fill:#000000" />
+    <rect
+       x="6"
+       y="2"
+       width="2"
+       height="120"
+       id="rect8"
+       style="fill:#000000" />
+    <rect
+       x="16"
+       y="2"
+       width="2"
+       height="120"
+       id="rect10"
+       style="fill:#000000" />
+    <rect
+       x="22"
+       y="2"
+       width="2"
+       height="120"
+       id="rect12"
+       style="fill:#000000" />
+    <rect
+       x="26"
+       y="2"
+       width="8"
+       height="120"
+       id="rect14"
+       style="fill:#000000" />
+    <rect
+       x="36"
+       y="2"
+       width="6"
+       height="120"
+       id="rect16"
+       style="fill:#000000" />
+    <rect
+       x="44"
+       y="2"
+       width="2"
+       height="20"
+       id="rect18"
+       style="fill:#000000" />
+    <rect
+       x="54"
+       y="2"
+       width="2"
+       height="40"
+       id="rect20"
+       style="fill:#000000" />
+    <rect
+       x="60"
+       y="2"
+       width="4"
+       height="20"
+       id="rect22"
+       style="fill:#000000" />
+    <rect
+       x="66"
+       y="2"
+       width="2"
+       height="120"
+       id="rect24"
+       style="fill:#000000" />
+    <rect
+       x="74"
+       y="2"
+       width="4"
+       height="100"
+       id="rect26"
+       style="fill:#000000" />
+    <rect
+       x="80"
+       y="2"
+       width="2"
+       height="100"
+       id="rect28"
+       style="fill:#000000" />
+    <rect
+       x="88"
+       y="2"
+       width="2"
+       height="120"
+       id="rect30"
+       style="fill:#000000" />
+    <rect
+       x="92"
+       y="2"
+       width="2"
+       height="100"
+       id="rect32"
+       style="fill:#000000" />
+    <rect
+       x="100"
+       y="2"
+       width="4"
+       height="100"
+       id="rect34"
+       style="fill:#000000" />
+    <rect
+       x="110"
+       y="2"
+       width="4"
+       height="100"
+       id="rect36"
+       style="fill:#000000" />
+    <rect
+       x="116"
+       y="2"
+       width="6"
+       height="100"
+       id="rect38"
+       style="fill:#000000" />
+    <rect
+       x="124"
+       y="2"
+       width="2"
+       height="100"
+       id="rect40"
+       style="fill:#000000" />
+    <rect
+       x="132"
+       y="2"
+       width="6"
+       height="100"
+       id="rect42"
+       style="fill:#000000" />
+    <rect
+       x="140"
+       y="2"
+       width="4"
+       height="100"
+       id="rect44"
+       style="fill:#000000" />
+    <rect
+       x="146"
+       y="2"
+       width="2"
+       height="100"
+       id="rect46"
+       style="fill:#000000" />
+    <rect
+       x="154"
+       y="2"
+       width="2"
+       height="60"
+       id="rect48"
+       style="fill:#000000" />
+    <rect
+       x="158"
+       y="2"
+       width="6"
+       height="20"
+       id="rect50"
+       style="fill:#000000" />
+    <rect
+       x="170"
+       y="2"
+       width="4"
+       height="40"
+       id="rect52"
+       style="fill:#000000" />
+    <rect
+       x="176"
+       y="2"
+       width="4"
+       height="120"
+       id="rect54"
+       style="fill:#000000" />
+    <rect
+       x="186"
+       y="2"
+       width="6"
+       height="120"
+       id="rect56"
+       style="fill:#000000" />
+    <rect
+       x="194"
+       y="2"
+       width="2"
+       height="120"
+       id="rect58"
+       style="fill:#000000" />
+    <rect
+       x="198"
+       y="2"
+       width="4"
+       height="120"
+       id="rect60"
+       style="fill:#000000" />
+    <rect
+       x="44"
+       y="22"
+       width="4"
+       height="20"
+       id="rect62"
+       style="fill:#000000" />
+    <rect
+       x="60"
+       y="22"
+       width="2"
+       height="20"
+       id="rect64"
+       style="fill:#000000" />
+    <rect
+       x="162"
+       y="22"
+       width="2"
+       height="20"
+       id="rect66"
+       style="fill:#000000" />
+    <rect
+       x="44"
+       y="42"
+       width="2"
+       height="80"
+       id="rect68"
+       style="fill:#000000" />
+    <rect
+       x="48"
+       y="42"
+       width="4"
+       height="20"
+       id="rect70"
+       style="fill:#000000" />
+    <rect
+       x="56"
+       y="42"
+       width="6"
+       height="40"
+       id="rect72"
+       style="fill:#000000" />
+    <rect
+       x="162"
+       y="42"
+       width="4"
+       height="20"
+       id="rect74"
+       style="fill:#000000" />
+    <rect
+       x="168"
+       y="42"
+       width="2"
+       height="40"
+       id="rect76"
+       style="fill:#000000" />
+    <rect
+       x="50"
+       y="62"
+       width="4"
+       height="40"
+       id="rect78"
+       style="fill:#000000" />
+    <rect
+       x="154"
+       y="62"
+       width="4"
+       height="40"
+       id="rect80"
+       style="fill:#000000" />
+    <rect
+       x="160"
+       y="62"
+       width="2"
+       height="20"
+       id="rect82"
+       style="fill:#000000" />
+    <rect
+       x="58"
+       y="82"
+       width="6"
+       height="20"
+       id="rect84"
+       style="fill:#000000" />
+    <rect
+       x="164"
+       y="82"
+       width="2"
+       height="20"
+       id="rect86"
+       style="fill:#000000" />
+    <rect
+       x="172"
+       y="82"
+       width="2"
+       height="20"
+       id="rect88"
+       style="fill:#000000" />
+    <rect
+       x="48"
+       y="102"
+       width="6"
+       height="20"
+       id="rect90"
+       style="fill:#000000" />
+    <rect
+       x="58"
+       y="102"
+       width="4"
+       height="20"
+       id="rect92"
+       style="fill:#000000" />
+    <rect
+       x="70"
+       y="102"
+       width="6"
+       height="20"
+       id="rect94"
+       style="fill:#000000" />
+    <rect
+       x="78"
+       y="102"
+       width="8"
+       height="20"
+       id="rect96"
+       style="fill:#000000" />
+    <rect
+       x="92"
+       y="102"
+       width="8"
+       height="20"
+       id="rect98"
+       style="fill:#000000" />
+    <rect
+       x="102"
+       y="102"
+       width="6"
+       height="20"
+       id="rect100"
+       style="fill:#000000" />
+    <rect
+       x="110"
+       y="102"
+       width="2"
+       height="20"
+       id="rect102"
+       style="fill:#000000" />
+    <rect
+       x="114"
+       y="102"
+       width="4"
+       height="20"
+       id="rect104"
+       style="fill:#000000" />
+    <rect
+       x="126"
+       y="102"
+       width="2"
+       height="20"
+       id="rect106"
+       style="fill:#000000" />
+    <rect
+       x="132"
+       y="102"
+       width="8"
+       height="20"
+       id="rect108"
+       style="fill:#000000" />
+    <rect
+       x="144"
+       y="102"
+       width="2"
+       height="20"
+       id="rect110"
+       style="fill:#000000" />
+    <rect
+       x="150"
+       y="102"
+       width="2"
+       height="20"
+       id="rect112"
+       style="fill:#000000" />
+    <rect
+       x="154"
+       y="102"
+       width="6"
+       height="20"
+       id="rect114"
+       style="fill:#000000" />
+    <rect
+       x="162"
+       y="102"
+       width="4"
+       height="20"
+       id="rect116"
+       style="fill:#000000" />
+    <rect
+       x="168"
+       y="102"
+       width="2"
+       height="20"
+       id="rect118"
+       style="fill:#000000" />
+    <rect
+       x="22"
+       y="21"
+       width="154"
+       height="2"
+       id="rect120"
+       style="fill:#000000" />
+    <rect
+       x="22"
+       y="41"
+       width="154"
+       height="2"
+       id="rect122"
+       style="fill:#000000" />
+    <rect
+       x="22"
+       y="61"
+       width="154"
+       height="2"
+       id="rect124"
+       style="fill:#000000" />
+    <rect
+       x="22"
+       y="81"
+       width="154"
+       height="2"
+       id="rect126"
+       style="fill:#000000" />
+    <rect
+       x="22"
+       y="101"
+       width="154"
+       height="2"
+       id="rect128"
+       style="fill:#000000" />
+    <rect
+       x="0"
+       y="0"
+       width="202"
+       height="2"
+       id="rect130"
+       style="fill:#000000" />
+    <rect
+       x="0"
+       y="122"
+       width="202"
+       height="2"
+       id="rect132"
+       style="fill:#000000" />
+  </g>
 </svg>

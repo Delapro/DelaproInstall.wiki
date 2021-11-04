@@ -27,6 +27,7 @@ Datamatrix
 Codablock-F
 ![Barcode-Beispiel-Codablock-F](Bilder/MDR/Barcode-Beispiel-CodablockF-easy.svg "Barcode-Beispiel-Codablock-F")
 &nbsp; 
+
 ![Barcode-Beispiel-Codablock-F-Markant](Bilder/MDR/Barcode-Beispiel-CodablockF-easy-Markant.svg "Barcode-Beispiel-Codablock-F-Markant")
 
 &nbsp;

@@ -4,7 +4,7 @@
 
 #### Strichcodes
 
-Code128
+##### Code128
 &nbsp; 
 
 ![Barcode-Beispiel-Strichcode](Bilder/MDR/Barcode-Beispiel-Strichcode-easy.svg "Barcode-Beispiel-Strichcode")
@@ -14,7 +14,7 @@ Code128
 
 #### 2D Codes
 
-QR-Code
+##### QR-Code
 &nbsp; 
 
 ![Barcode-Beispiel-QR-Code](Bilder/MDR/Barcode-Beispiel-QR-Code-easy.svg "Barcode-Beispiel-QR-Code")
@@ -22,7 +22,7 @@ QR-Code
 
 ![Barcode-Beispiel-QR-Code-Markant](Bilder/MDR/Barcode-Beispiel-QR-Code-easy-Markant.svg "Barcode-Beispiel-QR-Code-Markant")
 
-Datamatrix
+##### Datamatrix
 &nbsp; 
 
 ![Barcode-Beispiel-Datamatrix](Bilder/MDR/Barcode-Beispiel-Datamatrix-easy.svg "Barcode-Beispiel-Datamatrix")
@@ -33,7 +33,7 @@ Datamatrix
 
 #### nicht unterstütze 2D Codes
 
-Codablock-F
+##### Codablock-F
 &nbsp; 
 
 ![Barcode-Beispiel-Codablock-F](Bilder/MDR/Barcode-Beispiel-CodablockF-easy.svg "Barcode-Beispiel-Codablock-F")

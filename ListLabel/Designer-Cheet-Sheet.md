@@ -16,3 +16,4 @@ Um interne Zustände besser handhaben und abfragen zu können SetVar() und GetVa
 
 Bei Verwendung von Labeldruckern, wie z. B. über Auftrag->Auftragsaufkleber drucken, darauf achten, dass der richtige Drucker eingestellt ist! Im Zweifel die angelieferte XML-Datei nach dem übergebenen Drucker durchsuchen. Sonst hat man das Phänomen, dass der im Designer abgespeicherte Drucker nicht dem Drucker der für den Ausdruck verwendet wird entspricht.
 
+Verrutschen Tabellenfelder nach links, hängt dies meist mit einer unterdrückten Ausgabe des Feldes zusammen. Da man aber manchmal die Ausgabe von Nullwerten wie z. B. 0,0 unterbinden möchte, gibt man statt dessen einfach einen leeren String aus. Dazu muss man allerdings die Reihe zweimal hinterlegen, einmal mit der Bedingung zur Ausgabe mit z. B. Menge == 0 und einmal mit Menge <> 0.

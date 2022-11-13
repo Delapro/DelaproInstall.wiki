@@ -34,9 +34,10 @@ sudo spctl --master-enable
 
 ausführen und Systemeinstellungen->Sicherheit öffnen. Im Register Allgemein sollten bei "Apps-Download erlauben von" nur noch zwei Punkte auftauchen.
 
-# Windows 10 ISO herunterladen
+# Windows 10 oder 11 ISO herunterladen
 
 [Windows 10 ISO herunterladen](https://www.microsoft.com/de-de/software-download/windows10ISO)
+[Windows 11 ISO herunterladen](https://www.microsoft.com/de-de/software-download/windows11)
 
 # Virtuelle Maschine in VirtualBox anlegen
 

@@ -276,6 +276,7 @@ Notepad öffnen
 &nbsp; 
 
 &nbsp; 
+> Hinweis: Wenn der Inventory Mode aktiv ist und der Barcodescanner vom USB-Kabel abgezogen wird, blinkt die LED um den Scanknopf grün, wenn der Scanner aktiv ist. Nach zwei oder drei Minuten geht der Scanner in den Stromsparmodus. Dann bleibt die LED aus. Durch druck auf den Scanknopf wird der Scanner wieder aktiviert.
 
 &nbsp; 
 

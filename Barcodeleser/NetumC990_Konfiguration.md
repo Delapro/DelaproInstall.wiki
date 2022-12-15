@@ -270,7 +270,7 @@ Notepad öffnen
 
 
 ### Inventory Mode aktivieren
-![C990 InventoryMode](Bilder/Barcodeleser/Netum/C990/C990-Storage-Inventory-Mode.svg "SVG-C990 Inventory Mode aktivieren")
+![C990 InventoryMode](Bilder/Barcodeleser/Netum/C990/C990-Storage-Inventory-Mode.svg "SVG-C990 Inventory Mode aktivieren"){:height="25%" width="25%"}
 &nbsp;
 
 &nbsp; 

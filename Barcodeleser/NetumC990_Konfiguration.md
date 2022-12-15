@@ -280,37 +280,6 @@ Notepad öffnen
 
 ![C990 Scantaste LED grün blinken](Bilder/Barcodeleser/Netum/C990/C990-ScanTaste-LED-gruen-blinken.svg "SVG-C990 Scantaste LED grün blinken")
 
-```SVG
-<svg width="170" height="195" xmlns="http://www.w3.org/2000/svg">
- <g id="C990-Barcodescanner-Taste">
-  <title>C990-Barcodescanner-Taste</title>
-  <rect fill="#000000" stroke="#000" x="0" y="0" width="170" height="195" id="Hintergrund"/>
-  <rect fill="#274472" x="80" y="29" width="10" height="20" id="BluetoothLED" rx="6" stroke="#000">
-<!--
-    <animate
-      attributeName="fill"
-      values="#0000ff;#5784b2"
-      keyTimes="0;0.7"
-      dur=".4s"
-      calcMode="discrete"
-      repeatCount="indefinite" />
--->
-  </rect>
-    <rect fill="#5784b2" x="38" y="69" width="95" height="100" id="LED" rx="25" stroke="#000">
-      <animate
-        attributeName="fill"
-        values="#00ff00;#5784b2"
-        keyTimes="0;0.2"
-        dur="2.5s"
-        calcMode="discrete"
-        repeatCount="indefinite" />
-  </rect>
-  <rect fill="#000000" x="48" y="79" width="75" height="80" id="Taste" rx="20" stroke="#000"/>
- </g>
-
-</svg>
-```
-
 &nbsp; 
 
 &nbsp; 

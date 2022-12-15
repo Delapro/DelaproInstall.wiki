@@ -2,7 +2,7 @@
 
 ## Reset des Barcodelesers durchführen
 
-![C990 Reset](Bilder/Barcodeleser/Netum/C990/C990-Init-1.svg "SVG-C990 Reset")
+![C990 Reset](Bilder/Barcodeleser/Netum/C990/C990-Init-1.svg "SVG-C990 Reset"){:height="50%" width="50%"}
 &nbsp;
 
 &nbsp; 
@@ -24,7 +24,7 @@
 &nbsp; 
 
 ### Enter Setup
-![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup")
+![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup"){:height="200%" width="200%"}
 &nbsp;
 
 &nbsp; 

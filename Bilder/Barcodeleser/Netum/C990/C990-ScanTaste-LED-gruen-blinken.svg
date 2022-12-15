@@ -1,8 +1,8 @@
 <svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
  <g id="C990-Barcodescanner-Taste">
   <title>C990-Barcodescanner-Taste</title>
-  <rect id="Hintergrund" height="580" width="519" y="14" x="228" stroke="#000" fill="#000000"/>
-  <rect stroke="#000" rx="100" id="LED" height="400" width="380" y="90" x="299.99999" fill="#00ff00">
+  <rect id="Hintergrund" height="145" width="130" y="3.5" x="57" stroke="#000" fill="#000000"/>
+  <rect stroke="#000" rx="25" id="LED" height="100" width="95" y="22.5" x="75" fill="#00ff00">
     <animate
       attributeName="fill"
       values="#00ff00;#5784b2"
@@ -11,6 +11,6 @@
       calcMode="discrete"
       repeatCount="indefinite" />
   </rect>
-  <rect stroke="#000" rx="80" id="Taste" height="320" width="300" y="130" x="340" fill="#000000"/>
+  <rect stroke="#000" rx="20" id="Taste" height="80" width="75" y="32.5" x="85" fill="#000000"/>
  </g>
 </svg>

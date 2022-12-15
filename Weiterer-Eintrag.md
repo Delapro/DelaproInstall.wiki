@@ -22,3 +22,7 @@ Daneben kann man auch spezielle Zeichen verwenden, wie z. B. :+1:, welches mitte
 Dann gibts natürlich noch SVG:
 
 ![Ein alternativer Text zum McEasy Logo und Schriftzug](Bilder/McEasy_und_easy_innovative_software_Schriftzug_Vektoren_2_-_perfekt_-_Kopie.svg "SVG-McEasy Bild")
+
+Zum schnellen Editieren von SVG-Grafiken gibt es diesen Onlineeditor: https://editor.method.ac/, oder wenn per Code direkt was probiert werden soll: https://editsvgcode.com/.
+Generelle Infos: https://developer.mozilla.org/en-US/docs/Web/SVG
+ein paar Tutorials gibts es hier: https://webplatform.github.io/docs/svg/tutorials/

@@ -2,7 +2,7 @@
 
 ## Reset des Barcodelesers durchführen
 
-![C990 Reset](Bilder/Barcodeleser/Netum/C990/C990-Init-1.svg "SVG-C990 Reset"){:height="50%" width="50%"}
+![C990 Reset](Bilder/Barcodeleser/Netum/C990/C990-Init-1.svg "SVG-C990 Reset")
 &nbsp;
 
 &nbsp; 
@@ -24,7 +24,7 @@
 &nbsp; 
 
 ### Enter Setup
-![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup"){:height="200%" width="200%"}
+![C990 EnterSetup](Bilder/Barcodeleser/Netum/C990/C990-Enter-Setup.svg "SVG-C990 Enter-Setup")
 &nbsp;
 
 &nbsp; 
@@ -270,7 +270,7 @@ Notepad öffnen
 
 
 ### Inventory Mode aktivieren
-![C990 InventoryMode](Bilder/Barcodeleser/Netum/C990/C990-Storage-Inventory-Mode.svg "SVG-C990 Inventory Mode aktivieren"){:height="25%" width="25%"}
+![C990 InventoryMode](Bilder/Barcodeleser/Netum/C990/C990-Storage-Inventory-Mode.svg "SVG-C990 Inventory Mode aktivieren")
 &nbsp;
 
 &nbsp; 
@@ -278,11 +278,7 @@ Notepad öffnen
 &nbsp; 
 > Hinweis: Wenn der Inventory Mode aktiv ist und der Barcodescanner vom USB-Kabel abgezogen wird, blinkt die LED um den Scanknopf grün, wenn der Scanner aktiv ist. Nach zwei oder drei Minuten geht der Scanner in den Stromsparmodus. Dann bleibt die LED aus. Durch druck auf den Scanknopf wird der Scanner wieder aktiviert.
 
-![C990 Scantaste LED grün blinken](Bilder/Barcodeleser/Netum/C990/C990-ScanTaste-LED-gruen-blinken.svg "SVG-C990 Scantaste LED grün blinken"){:height="25%" width="25%"}
-
-```SVG
-
-```
+![C990 Scantaste LED grün blinken](Bilder/Barcodeleser/Netum/C990/C990-ScanTaste-LED-gruen-blinken.svg "SVG-C990 Scantaste LED grün blinken")
 
 &nbsp; 
 

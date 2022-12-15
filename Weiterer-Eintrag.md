@@ -27,4 +27,4 @@ Zum schnellen Editieren von SVG-Grafiken gibt es diesen Onlineeditor: https://ed
 Generelle Infos: https://developer.mozilla.org/en-US/docs/Web/SVG
 ein paar Tutorials gibts es hier: https://webplatform.github.io/docs/svg/tutorials/
 
-![Ein alternativer Text zum McEasy Logo und Schriftzug animiert](Bilder/McEasy_und_easy_innovative_software_Schriftzug_Vektoren_2_-_perfekt_-_Kopie_Animiert.svg "SVG-McEasy Bild animiert")
+![Ein alternativer Text zum McEasy Logo und Schriftzug animiert](Bilder/McEasy_und_easy_innovative_software_Schriftzug_Vektoren_2_-_perfekt_-_Kopie-Animiert.svg "SVG-McEasy Bild animiert")

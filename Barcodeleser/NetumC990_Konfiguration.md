@@ -278,23 +278,9 @@ Notepad öffnen
 &nbsp; 
 > Hinweis: Wenn der Inventory Mode aktiv ist und der Barcodescanner vom USB-Kabel abgezogen wird, blinkt die LED um den Scanknopf grün, wenn der Scanner aktiv ist. Nach zwei oder drei Minuten geht der Scanner in den Stromsparmodus. Dann bleibt die LED aus. Durch druck auf den Scanknopf wird der Scanner wieder aktiviert.
 
+![C990 Scantaste LED grün blinken](Bilder/Barcodeleser/Netum/C990/C990-ScanTaste-LED-grün-blinken.svg "SVG-C990 Scantaste LED grün blinken")
+
 ```SVG
-<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
- <g id="C990-Barcodescanner-Taste">
-  <title>C990-Barcodescanner-Taste</title>
-  <rect id="Hintergrund" height="580" width="519" y="14" x="228" stroke="#000" fill="#000000"/>
-  <rect stroke="#000" rx="100" id="LED" height="400" width="380" y="90" x="299.99999" fill="#00ff00">
-    <animate
-      attributeName="fill"
-      values="#00ff00;#5784b2"
-      keyTimes="0;0.2"
-      dur="2.5s"
-      calcMode="discrete"
-      repeatCount="indefinite" />
-  </rect>
-  <rect stroke="#000" rx="80" id="Taste" height="320" width="300" y="130" x="340" fill="#000000"/>
- </g>
-</svg>
 
 ```
 

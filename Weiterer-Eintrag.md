@@ -62,3 +62,8 @@ Zeichen|Unicode|Link
 🔷||https://emojipedia.org/large-blue-diamond/
 🟦||https://emojipedia.org/large-blue-square/
 
+Liste kann noch mit den Farben yellow, orange, brown und white ergänzt werden.
+
+Liste nach Formen
+🟩🟥🟧🟨🟫🟦⬜⬛🟪
+🟢🔴🔵

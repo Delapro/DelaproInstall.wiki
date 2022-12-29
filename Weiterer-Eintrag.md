@@ -42,3 +42,23 @@ und noch weil es so schön ist eine TODO-Liste:
 
 - [ ] TODO1
 - [ ] TODO2
+
+Spezielle Zeichen:
+
+Zeichen|Unicode|Link
+--|--|--
+🟢||https://emojipedia.org/large-green-circle/
+🟩||https://emojipedia.org/large-green-square/
+✅||https://emojipedia.org/check-mark-button/
+🍎||https://emojipedia.org/red-apple/
+🔴||https://emojipedia.org/large-red-circle/
+🟥||https://emojipedia.org/large-red-square/
+🔺||https://emojipedia.org/red-triangle-pointed-up/
+🔻||https://emojipedia.org/red-triangle-pointed-down/
+🔽||https://emojipedia.org/downwards-button/
+🔼||https://emojipedia.org/upwards-button/
+🔵||https://emojipedia.org/large-blue-circle/
+🔹||https://emojipedia.org/small-blue-diamond/
+🔷||https://emojipedia.org/large-blue-diamond/
+🟦||https://emojipedia.org/large-blue-square/
+

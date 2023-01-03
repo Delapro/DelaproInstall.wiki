@@ -67,3 +67,11 @@ Liste kann noch mit den Farben yellow, orange, brown und white ergänzt werden.
 Liste nach Formen
 🟩🟥🟧🟨🟫🟦⬜⬛🟪
 🟢🔴🔵
+
+🦷 https://emojipedia.org/de/zahn/
+👩‍⚕️ https://emojipedia.org/de/%C3%A4rztin/
+👨‍⚕️ https://emojipedia.org/de/arzt/
+🪥 https://emojipedia.org/de/zahnb%C3%BCrste/
+
+Einzeln: 🏳️⬛⬜🟥
+Kombiniert: 🏳️‍⬛‍⬜‍🟥

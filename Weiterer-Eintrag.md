@@ -38,6 +38,35 @@ Test mit Mermaid
       C-->D;
 ```
 
+oder wie wärs mit einer Mindmap:
+```mermaid
+mindmap
+  root((mindmap))
+    Origins
+      Long history
+      ::icon(fa fa-book)
+      Popularisation
+        British popular psychology author Tony Buzan
+    Research
+      On effectiveness<br/>and features
+      On Automatic creation
+        Uses
+            Creative techniques
+            Strategic planning
+            Argument mapping
+    Tools
+      Pen and paper
+      Mermaid
+```
+
+```mermaid
+  graph LR
+    a[Win OS SMB Converter]
+    b[Win XP SMBv1]
+    c[ ]-- SMBv3 -->a
+    a-- SMBv1 -->b
+```
+
 und noch weil es so schön ist eine TODO-Liste:
 
 - [ ] TODO1

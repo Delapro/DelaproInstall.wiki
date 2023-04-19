@@ -11,7 +11,7 @@
 - [Box](https://www.box.com/de-de/home)
 - [NextCloud](https://docs.nextcloud.com/server/12/benutzerhandbuch/files/access_webdav.html)
 - [QNAP myQNAPCloud](https://www.qnap.com/de-de/how-to/tutorial/article/mit-dem-myqnapcloud-service-auf-ihr-qnap-ger%C3%A4t-zugreifen/)
-- [MagentaCloud](https://cloud.telekom-dienste.de/hilfe)
+- [MagentaCloud](https://cloud.telekom-dienste.de/hilfe) -> verwendet mittlerweile Nextcloud als Basis: https://github.com/nextmcloud
 - [1&1 Online Laufwerk](https://hilfe-center.1und1.de/tarifergaenzungen-c85328/1und1-online-speicher-c84531)
 - [Ionos HighDrive](https://hidrive-help.ionos.com/)
 

@@ -1,5 +1,7 @@
 Delapro kann auf einem Mac installiert werden, allerdings wird dazu eine virtuelle Maschine benötigt.
 
+> Durch die neuen M-Prozessoren funktioniert die Einrichtung mittels VirtualBox nicht mehr! Eine mögliche Alternative ist: https://mac.getutm.app/
+
 Hier wird die Einrichtung am Beispiel von VirtualBox beschrieben.
 
 # VirtualBox herunterladen

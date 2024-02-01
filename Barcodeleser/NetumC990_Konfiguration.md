@@ -344,5 +344,12 @@ Notepad öffnen
 .\zint.exe -o Barcode-Beispiel-CodablockF-easy.svg --barcode=74 -d 'EASY'
 .\zint.exe -o Barcode-Beispiel-CodablockF-2-easy.svg --barcode=74 -d 'EASYEASYEASYEASYEASY'
 
+# weitere Datamatrix-Barcodes-Einstellungen bei Problemen:
+.\zint.exe -o C990-Datamatrix-aktivieren.svg --barcode=71 -d 'EC26'
+.\zint.exe -o C990-Datamatrix-deaktivieren.svg --barcode=71 -d 'DC26'
+.\zint.exe -o C990-Datamatrix-Rectangular-aktivieren.svg --barcode=71 -d 'DMXc'
+.\zint.exe -o C990-Datamatrix-Rectangular-deaktivieren.svg --barcode=71 -d 'DMXd'
+.\zint.exe -o C990-DMRE-aktivieren.svg --barcode=71 -d 'UDI1'
+.\zint.exe -o C990-DMRE-deaktivieren.svg --barcode=71 -d 'UDI0'
 ```
 

@@ -17,6 +17,7 @@ In 2024 bekommt man die Fehlermeldung
 >
 > PowerShell hat versucht, eine schädliche Ressource zu laden, die als Heur.BZC.ZFV.Boxter.1054.8E532EF0 erkannt wurde, und wurde blockiert. Ihr Gerät ist sicher.
 
+Trotz definierter Ausnahmen funktioniert es nicht, Bitdefender muss abgestellt werden! Dazu Bitdefender öffnen, links Schutz anklicken, rechts bei Virus öffnen anklicken, oben im Register Erweitert anklicken und dann Bitdefender-Schild ausschalten. Danach kann man die Zeitspanne wählen, wie lange der Bitdefender ausgeschaltet sein soll.
 
 ## Norton
 

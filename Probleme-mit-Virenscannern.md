@@ -2,11 +2,21 @@
 
 ## Bitdefender
 
-### Bitdefender Total Security 2020
+### Bitdefender Total Security 202x
 
 Bitdefender mag leider Powershell nicht und sieht fast jede Powershellaktion als Bedrohung und entfernt die Skripte.
 
 Demzufolge muss bei Bitdefender Total Security 2020 easy.PS1 und Powershell bei den Ausnahmen hinterlegt werden. Dazu geht man auf Schutz (link Seite), dann bei erweiterte Gefahrenabwehr auf Einstellungen, dort kann man nun die Ausnahmen für c:\temp\easy.PS1 und C:\Windows\System32\WindowsPowershell\1.0\powershell.exe definieren.
+
+In 2024 bekommt man die Fehlermeldung
+> Verdächtige Aktivität blockiert
+> jetzt
+>
+> Funktion:
+> Virenschutz
+>
+> PowerShell hat versucht, eine schädliche Ressource zu laden, die als Heur.BZC.ZFV.Boxter.1054.8E532EF0 erkannt wurde, und wurde blockiert. Ihr Gerät ist sicher.
+
 
 ## Norton
 

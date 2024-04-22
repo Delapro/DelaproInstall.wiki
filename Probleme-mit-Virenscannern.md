@@ -33,3 +33,7 @@ Bei Problemen im Netz auf Netzlaufwerken beim Erzeugen der PDF-Dateien, wenn KZB
 ```
 
 Die LOG-Datei bei KZBVExp /DEBUG steigt einfach bei der Kopieren-Zeile mit der Fehlermeldung 75 aus.
+
+Um die Menüs für die Einstellungen zur Definition der Ausschlüsse zu finden geht man einfach über das Suchsymbol und sucht nach Einstellungen. Bei den Einstellungen wählt man dann Antivirus und dann das Register "Scans und Risiken", dort wird man dann fündig:
+
+![image](https://github.com/Delapro/DelaproInstall/assets/16536936/5ecc31de-b12e-467e-aae4-732b6fb2699d)

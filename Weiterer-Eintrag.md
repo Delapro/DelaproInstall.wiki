@@ -29,6 +29,40 @@ ein paar Tutorials gibts es hier: https://webplatform.github.io/docs/svg/tutoria
 
 ![Ein alternativer Text zum McEasy Logo und Schriftzug animiert](Bilder/McEasy_und_easy_innovative_software_Schriftzug_Vektoren_2_-_perfekt_-_Kopie-Animiert.svg "SVG-McEasy Bild animiert")
 
+
+Verschiedene Hinweise, leider nur in Englisch:
+```
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
+```
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+> [!TIP]
+> Helpful advice for doing things better or more easily.
+
+> [!IMPORTANT]
+> Key information users need to know to achieve their goal.
+
+> [!WARNING]
+> Urgent info that needs immediate user attention to avoid problems.
+
+> [!CAUTION]
+> Advises about risks or negative outcomes of certain actions.
+
+
 Test mit Mermaid
 ```mermaid
   graph TD;

@@ -63,6 +63,16 @@ Verschiedene Hinweise, leider nur in Englisch:
 > Advises about risks or negative outcomes of certain actions.
 
 
+```
+In Wikis werden Fußnoten nicht unterstützt!! Schade...
+
+Man kann auch mit Fußnoten arbeiten[^1]. Und damit alles belegen[^2]!
+
+[^1]: Quelle 1:
+[^2]: Quelle 2:
+
+```
+
 Test mit Mermaid
 ```mermaid
   graph TD;

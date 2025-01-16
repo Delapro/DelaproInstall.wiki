@@ -71,7 +71,9 @@ Link: [einheitliche für alle Aufträge](#einheitlich-f%C3%BCr-alle-auftr%C3%A4g
 ```
 ergibt: [einheitliche für alle Aufträge](#einheitlich-f%C3%BCr-alle-auftr%C3%A4ge)
 
-Dabei müssen Leerzeichen durch ein Minus (-) ersetzt werden, Umlaute entsprechend nach Internetkonventionen verwendet werden und alles klein geschrieben sein!
+Dabei müssen Leerzeichen durch ein Minus (-) ersetzt werden, Umlaute entsprechend nach Internetkonventionen verwendet werden und alles klein geschrieben sein! Hier ein Beispiel wie ein komplexeres Dokument aussieht: https://github.com/livingsocial/api-design/blob/master/README.md
+
+weitere Infos, siehe: https://stackoverflow.com/questions/27981247/github-markdown-same-page-link
 
 
 ```

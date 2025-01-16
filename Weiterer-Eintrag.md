@@ -62,6 +62,17 @@ Verschiedene Hinweise, leider nur in Englisch:
 > [!CAUTION]
 > Advises about risks or negative outcomes of certain actions.
 
+Links innerhalb eines Dokuments, Umlaute beachten!
+
+```
+# Einheitlich für alle Aufträge
+...
+Link: [einheitliche für alle Aufträge](#einheitlich-f%C3%BCr-alle-auftr%C3%A4ge)
+```
+ergibt: [einheitliche für alle Aufträge](#einheitlich-f%C3%BCr-alle-auftr%C3%A4ge)
+
+Dabei müssen Leerzeichen durch ein Minus (-) ersetzt werden, Umlaute entsprechend nach Internetkonventionen verwendet werden und alles klein geschrieben sein!
+
 
 ```
 In Wikis werden Fußnoten nicht unterstützt!! Schade...

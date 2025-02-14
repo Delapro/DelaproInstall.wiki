@@ -37,6 +37,58 @@ cd $env:AppData\Microsoft\Signatures
 
 ```
 
+## Grafiken
+Es ist auch möglich Grafiken bzw. Logos in die Signatur mit zu übernehmen. Dazu muss man allerdings die passende Datei zuerst ausfindig machen und konvertieren. Die Grafiken sind im Outlook Signaturverzeichnis in einem Unterverzeichnis gespeichert.
+
+Notwendige Routine zum Konvertieren:
+```Powershell
+Function Image2DATAUri {
+     Param([String]$path)
+
+     [bool]$valid = ($path -ne "")
+     if($valid) {
+         [String[]]$elements = $path.split(".")
+         [int]$max = $elements.Count -1
+         [String]$ext = $elements[$max]
+         [String]$uri = "data:image/$($ext);base64,"
+         $elements[$max] = "txt"
+         [String]$txtPath = $elements -join "."
+
+         if(!(Test-Path $path)) {
+             echo ""
+             echo "Unable to find image file: $path"
+             break
+         }
+
+         if((Test-Path $txtPath)) {
+             echo ""
+             echo "Output file already exists: $txtPath, clearing file"
+             Clear-Content $txtPath
+         }
+     } else {
+         break
+     }
+     [String]$base64 = [convert]::ToBase64String((Get-Content $path -encoding byte))
+     Write-Output ($uri + $base64)
+}
+
+# Beispiel Get-ImageDataUri -path "J:\easyDesign\McEasy\McEasy und easy innovative software Schriftzug Vektoren 2 - perfekt.bmp" -AltName 'easy innovative software Logo'
+Function Get-ImageDataUri {
+     Param([string]$path, [string]$AltName)
+
+     $dataUri = Image2DATAUri -Path $Path
+     "<img alt='$AltName' src='$dataUri' />"
+}
+```
+
+Beispielaufruf: <Code>Get-ImageDataUri -path .\image001.jpg | Set-Clipboard</Code>
+
+Nun muss man in der Signatur-HTML-Datei im Outlook den Punkt finden wo die Grafik verwendet wird. Am einfachsten sucht man nach image001.jpg. Allerdings taucht der Name image001.jpg dreimal auf. Die ersten beiden Eintragungen müssen entfernt werden und die letzte muss ersetzt werden.
+
+```
+```
+
+
 ## Mögliche Probleme
 
 Umlautprobleme: unbedingt die Dateien als ANSI-Dateien abspeichern

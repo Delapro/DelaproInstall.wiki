@@ -124,6 +124,11 @@ mindmap
     a-- SMBv1 -->b
 ```
 
+Mermaid Version ausgeben:
+```mermaid
+  info
+```
+
 und noch weil es so schön ist eine TODO-Liste:
 
 - [ ] TODO1

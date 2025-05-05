@@ -2,6 +2,8 @@ Neuer Eintrag
 
 Wie man Tabellen erstellt: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-tables
 
+Escape-Zeichen ist der Backslash \\, manchmal auch der Backtick \`.
+
 [![Beispielbild](Testbild.png)](Testbild.png "Mein Titel")
 
 [![Beispielbild im Unterverzeichnis](Bilder/TestBild2.png)](Bilder/TestBild2.png "nix")

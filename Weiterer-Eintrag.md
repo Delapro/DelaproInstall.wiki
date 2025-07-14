@@ -178,10 +178,19 @@ Zeichen|Code
 [![p_win]](#-) Windows | `[![p_win]](#-)`
 [![p_mac]](#-) Mac | `[![p_mac]](#-)`
 [![p_wd]](#-) Word | `[![p_wd]](#-)`
+[![p_xl]](#-) Excel | `[![p_xl]](#-)`
+[![p_ol]](#-) Outlook | `[![p_ol]](#-)`
+[![p_tb]](#-) Thunderbird | `[![p_tb]](#-)`
 damit obiges funktioniert benötigt es passende Zuordnungen!
 Für p_win sieht das z. B. so aus <Code>`[p_win`]: ./resources/WindowsLogo.svg 'Windows'</Code>
 außerdem müssen die passenden svg-Dateien im resources-Unterverzeichnis vorhanden sein!
+
+Wichtig: Fügt man weitere Grafiken hinzu muss bei SVG Height immer auf 18 gesetzt werden, damit die passende Größe rauskommt! Das Thunderbird ist jetzt nicht ganz perfekt aber für den Anfang ok.
+
 <!-- Linker -->
 [p_win]: ./resources/WindowsLogo.svg 'Windows'
 [p_mac]: ./resources/AppleLogo.svg 'Mac'
 [p_wd]: ./resources/WordLogo.svg 'Word'
+[p_xl]: ./resources/ExcelLogo.svg 'Excel'
+[p_ol]: ./resources/OutlookLogo.svg 'Outlook'
+[p_tb]: ./resources/ThunderbirdLogo.svg 'Thunderbird'

@@ -185,7 +185,7 @@ damit obiges funktioniert benötigt es passende Zuordnungen!
 Für p_win sieht das z. B. so aus <Code>`[p_win`]: ./resources/WindowsLogo.svg 'Windows'</Code>
 außerdem müssen die passenden svg-Dateien im resources-Unterverzeichnis vorhanden sein!
 
-Wichtig: Fügt man weitere Grafiken hinzu muss bei SVG Height immer auf 18 gesetzt werden, damit die passende Größe rauskommt! Das Thunderbird ist jetzt nicht ganz perfekt aber für den Anfang ok.
+Wichtig: Fügt man weitere Grafiken hinzu muss bei SVG Height immer auf 18 gesetzt werden, damit die passende Größe rauskommt! Das Thunderbird ist jetzt nicht ganz perfekt aber für den Anfang ok. Hier wird nochmal einiges erklärt: https://github.com/sancarn/awesome-vba/issues/16.
 
 <!-- Linker -->
 [p_win]: ./resources/WindowsLogo.svg 'Windows'

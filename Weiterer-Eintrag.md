@@ -170,3 +170,18 @@ Liste nach Formen
 
 Einzeln: 🏳️⬛⬜🟥
 Kombiniert: 🏳️‍⬛‍⬜‍🟥
+
+
+Logos für verschiedene OSes und Programme
+Zeichen|Code
+--|--
+[![p_win]](#-) Windows | `[![p_win]](#-)`
+[![p_mac]](#-) Mac | `[![p_mac]](#-)`
+[![p_wd]](#-) Word | `[![p_wd]](#-)`
+damit obiges funktioniert benötigt es passende Zuordnungen!
+Für p_win sieht das z. B. so aus <Code>`[p_win`]: ./resources/WindowsLogo.svg 'Windows'</Code>
+außerdem müssen die passenden svg-Dateien im resources-Unterverzeichnis vorhanden sein!
+<!-- Linker -->
+[p_win]: ./resources/WindowsLogo.svg 'Windows'
+[p_mac]: ./resources/AppleLogo.svg 'Mac'
+[p_wd]: ./resources/WordLogo.svg 'Word'
